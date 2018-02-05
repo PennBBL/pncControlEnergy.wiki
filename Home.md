@@ -1,6 +1,6 @@
 Welcome to the pncControlEnergy wiki!
 
-Background: 
+Background: The brain need a good activation state (e.g., activation of executive control system and deactivation of default mode system) to handle executive control task (e.g., working memory). However, the energy is needed for the brain to transit from baseline to executive control activation, which is constrained by the underlying white matter structures. 
 
 Run the codes according to the order:
 
