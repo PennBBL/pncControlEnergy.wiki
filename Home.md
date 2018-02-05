@@ -13,7 +13,7 @@ Matlab code to remove the brain stem from the matrix, so the matrix will be 233*
 
 ### 3rd_Extract_Activation.R: 
 R code to extract average brain extraction, which will be the target state of control analysis.
-Reason: the average activation of all 949 subjects was used to represent a good executive control state
+```Reason: the average activation of all 949 subjects was used to represent a good executive control state```
 
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
