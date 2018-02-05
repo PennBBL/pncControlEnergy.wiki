@@ -36,6 +36,7 @@ Extract behavior data (e.g., Demographics, cognition scores) for gam analysis. I
 ### 6th_Energy_Effects.R: 
 All the statistical analysis in the paper. 
 1. Visualize the energy for each Yeo system 
+```We expect the frontal parietal system, which is responsible for executive control, will present highest control energy```
 2. Age effect of the whole brain average energy 
 3. Age effect of nodal energy 
 4. Age effect of Yeo system average energy 
