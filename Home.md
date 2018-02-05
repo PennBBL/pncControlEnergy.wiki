@@ -45,7 +45,7 @@ All the statistical analysis in the paper.
 5. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
 <br>&emsp; ```We expect a high positive correlation between control energy and distance, meaning the subjects with longer distance from current state to target state will need higher energy. Therefore, the age effect and cognition effects of distance should be similar to that of control energy.```
 6. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
-<br>&emsp; ```8-22 ages is a stage with rapid development of executive control abilities rather than visual or motor. So, we expect the significant age effect should be specific to executive control rather than general to other abilities, such as visual or motor.```
+<br>&emsp; ```8-22 ages is a stage with rapid development of executive control abilities rather than visual or motor. So, we expect the significant age effect should be specific to executive control rather than general to other abilities, such as visual and motor.```
 
 ### 7th_Vary_Rho_T.R: 
 Vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
