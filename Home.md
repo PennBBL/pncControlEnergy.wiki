@@ -41,7 +41,7 @@ All the statistical analysis in the paper.
 3. Age effect of the whole brain average energy, nodal energy, and Yeo system average energy 
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy will present an age effect. Here we explored it in three different levels```
 4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) 
-<br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., good working memory activation)```
+<br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., good executive control activation sate)```
 5. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
 6. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
 
