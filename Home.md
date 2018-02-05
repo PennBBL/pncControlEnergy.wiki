@@ -37,10 +37,10 @@ Extract behavior data (e.g., Demographics, cognition scores) for statistical ana
 All the statistical analysis in the paper. 
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present highest control energy```
-2. Correlation between energy and activation at nodal level (between energy and activation, energy and abs(activation)) 
-3. Age effect of the whole brain average energy, nodal energy, and Yeo system average energy 
+2. Correlation between energy and activation across subjects at nodal level (between energy and activation, energy and abs(activation)) 
+3. Age effect of the whole brain average energy, nodal energy, and Yeo system average energy across all subjects
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy will present an age effect. Here we explored it in three different levels```
-4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) 
+4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) across all subjects
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., good executive control activation sate)```
 5. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
 <br>&emsp; ```We expect a high positive correlation between control energy and distance, meaning the subjects with longer distance from current state to target state will need higher energy. Therefore, the age effect and cognition effects of distance should be similar to that of control energy.```
