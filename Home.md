@@ -13,16 +13,22 @@ Matlab code to remove the brain stem from the matrix, so the matrix will be 233*
 
 ### 3rd_Extract_Activation.R: 
 R code to extract average brain extraction, which will be the target state of control analysis.
-```Reason: the average activation of all 949 subjects was used to as a representative of a good executive control state```
+```Reason: the average 2back-0back activation of all 949 subjects was used to as a representative of a good executive control state```
 
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
-1. EnergyCal_SC_All0Initial_ActivationTarget: (Initial: all 0; Target: activation) 
-2. EnergyCal_SC_All0Initial_ActivationTarget_VaryRho: (Initial: all 0; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10) 
-3. EnergyCal_SC_All0Initial_ActivationTarget_VaryT: (Initialal: all 0; Target: activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10) 
-4. EnergyCal_SC_All0Initial_FP1Target: (Initialal: all 0; Target: FP 1) 
-5. EnergyCal_SC_All0Initial_Visual1Target: (Initialal: all 0; Target: Visual 1) 
-6. EnergyCal_SC_All0Initial_Motor1Target: (Initialal: all 0; Target: Motor 1)
+1. EnergyCal_SC_All0Initial_ActivationTarget:
+   ```Initial state: all 0 in whole brain; Target state: activation```
+2. EnergyCal_SC_All0Initial_ActivationTarget_VaryRho:
+   ```Initial: all 0 in whole brain; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
+3. EnergyCal_SC_All0Initial_ActivationTarget_VaryT: 
+   ```Initial: all 0 in whole brain; Target: activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper``` 
+4. EnergyCal_SC_All0Initial_FP1Target:
+   ```Initial: all 0 in whole brain; Target: Frontal-parietal system 1```
+5. EnergyCal_SC_All0Initial_Visual1Target:
+   ```Initial: all 0 in whole brain; Target: Visual 1```
+6. EnergyCal_SC_All0Initial_Motor1Target:
+   ```Initial: all 0 in whole brain; Target: Motor 1```
 
 ### 5th_Extract_Behavior.R: 
 Extract behavior data for gam analysis. In the forth step, a matrix of energy (944*233) will output. Here, make sure the subjects order of behavior is the same of the oder of energy values.
