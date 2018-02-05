@@ -37,9 +37,9 @@ Extract behavior data (e.g., Demographics, cognition scores) for gam analysis. I
 All the statistical analysis in the paper. 
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present highest control energy```
-2. Age effect of the whole brain average energy, nodal energy, and Yeo system average energy 
+2. Correlation between energy and activation at nodal level (between energy and activation, energy and abs(activation)) 
+3. Age effect of the whole brain average energy, nodal energy, and Yeo system average energy 
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy will present an age effect. Here we explored it in three different levels```
-3. Correlation between energy and activation at nodal level (between energy and activation, energy and abs(activation)) 
 4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) 
 <br>&emsp; ``````
 5. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
