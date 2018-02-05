@@ -1,5 +1,7 @@
 Welcome to the pncControlEnergy wiki!
 
+Background: 
+
 Run the codes according to the order:
 
 1st_CopyMatrices: Copy streamline count matrices (codes are Graham's)
