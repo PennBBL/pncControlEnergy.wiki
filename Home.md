@@ -31,7 +31,7 @@ Matlab code to calculate the the control energy
    ```Initial: all 0 in whole brain; Target: Motor 1```
 
 ### 5th_Extract_Behavior.R: 
-Extract behavior data for gam analysis. In the forth step, a matrix of energy (944*233) will output. Here, make sure the subjects order of behavior is the same of the oder of energy values.
+Extract behavior data (e.g., Demographics, cognition scores) for gam analysis. In the forth step, a matrix of energy (944*233) will output. Here, make sure the subjects order of behavior is the same of the oder of energy values.
 
 ### 6th_Energy_Effects.R: 
 All the statistical analysis in the paper. 
@@ -41,7 +41,7 @@ All the statistical analysis in the paper.
 4. Age effect of Yeo system average energy 
 5. Cognition effect of whole brain average energy (Only accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) 
 6. Cognition effect of nodal energy (Only F1ExecCompResAccuracy) 
-7. Age effect and Cognition effect of distance metric 
+7. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
 8. Correlation between energy and activation at nodal level (between energy and activation, energy and abs(activation)) 
 9. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
 
