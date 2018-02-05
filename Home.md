@@ -43,6 +43,7 @@ All the statistical analysis in the paper.
 4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) 
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., good executive control activation sate)```
 5. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
+<br>&emsp; ```We expect a high positive correlation between control energy and distance, meaning the subjects with longer distance from current state to target state will need higher energy. Therefore, the age effect and cognition effects of distance should be similar to that of control energy.```
 6. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
 
 ### 7th_Vary_Rho_T.R: 
