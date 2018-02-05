@@ -31,7 +31,7 @@ Matlab code to calculate the the control energy
    <br>&emsp; ```Initial: all 0 in whole brain; Target: Motor 1```
 
 ### 5th_Extract_Behavior.R: 
-Extract behavior data (e.g., Demographics, cognition scores) for statistical analysis. In the forth step, a matrix of energy (944*233) will output. Here, make sure the subjects order of behavior is the same of the oder of energy values. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used here for statistics.
+Extract behavior data (e.g., Demographics, cognition scores) for statistical analysis. In the forth step, a matrix of energy (944*233) will output. Here, make sure the subjects order of behavior is the same of the oder of energy values. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
 
 ### 6th_Energy_Effects.R: 
 All the statistical analysis in the paper. 
