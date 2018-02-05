@@ -3,9 +3,10 @@ Welcome to the pncControlEnergy wiki!
 ## Background: 
 The brain needs a good activation state (e.g., activation of executive control system and deactivation of default mode system) to support executive control tasks (e.g., working memory). The energy is needed for the brain to transit from baseline to good executive control activation, and it is constrained by the underlying white matter structures. Here, based on network control theory, we calculated the energy needed to transit from baseline state to the good executive control activation for each subject. As 8-22 ages is a key stage characterized by rapid development of executive control. We expect the control energy will present age effect and can predict the executive abilities. 
 
-Run the codes according to the order:
+## Run the codes according to the order:
 
-1st_CopyMatrices: Copy streamline count matrices (codes are Graham's)
+### 1st_CopyMatrices: 
+Copy streamline count matrices (codes are Graham's)
 
 2nd_Matrix_Extraction_Remove_BrainStem.m: Matlab code to remove the brain stem from the matrix, so the matrix will be 233*233
 
