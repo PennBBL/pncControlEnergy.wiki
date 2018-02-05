@@ -18,7 +18,7 @@ R code to extract average brain extraction, which will be the target state of co
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
 1. EnergyCal_SC_All0Initial_ActivationTarget:
-   ```Initial state: all 0 in whole brain; Target state: activation```
+ ```Initial state: all 0 in whole brain; Target state: activation```
 2. EnergyCal_SC_All0Initial_ActivationTarget_VaryRho:
    ```Initial: all 0 in whole brain; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
 3. EnergyCal_SC_All0Initial_ActivationTarget_VaryT: 
