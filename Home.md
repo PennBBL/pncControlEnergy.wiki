@@ -1,7 +1,7 @@
 Welcome to the pncControlEnergy wiki!
 
 ## Background: 
-The brain needs a good activation state (e.g., activation of executive control system and deactivation of default mode system) to support executive control tasks (e.g., working memory). The energy is needed for the brain to transit from baseline to good executive control activation, and it is constrained by the underlying white matter structures. Here, based on network control theory, we calculated the energy needed to transit from baseline state to the good executive control activation for each subject. As 8-22 ages is a key stage characterized by rapid development of executive control. We expect the control energy will present age effect and can predict the executive abilities. 
+The brain needs a good activation state (e.g., activation of executive control system and deactivation of default mode system) to support executive control tasks (e.g., working memory). How does the brain's network of anatomical connections help and constrain the transition from the baseline to good executive control activation? Here, based on network control theory, we calculated the optimal input signals to drive this transition for each subject. As 8-22 ages is a key stage characterized by rapid development of executive control. We expect the control energy will present age effect and can predict the executive abilities. 
 
 ## Run the codes according to the order:
 
