@@ -39,11 +39,11 @@ All the statistical analysis in the paper.
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present highest control energy```
 2. Age effect of the whole brain average energy, nodal energy, and Yeo system average energy 
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy will present an age effect. Here we explored it in three different levels```
-5. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) 
+3. Correlation between energy and activation at nodal level (between energy and activation, energy and abs(activation)) 
+4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) 
 <br>&emsp; ``````
-7. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
-8. Correlation between energy and activation at nodal level (between energy and activation, energy and abs(activation)) 
-9. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
+5. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
+6. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
 
 ### 7th_Vary_Rho_T.R: 
 Vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
