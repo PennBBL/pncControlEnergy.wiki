@@ -7,7 +7,7 @@ The brain needs a good activation state (e.g., activation of executive control s
 
 ### 1st_CopyMatrices: 
 Copy streamline count matrices (codes are Graham's)
-```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0.```
+<br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining.```
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m: 
 Matlab code to remove the brain stem from the matrix, so the matrix will be 233*233
@@ -15,11 +15,13 @@ Matlab code to remove the brain stem from the matrix, so the matrix will be 233*
 ### 3rd_Extract_Activation.R: 
 R code to extract average brain activation, which will be the target state of control analysis.
 <br>&emsp; ```As working memory is a key element of executive function, we calculated the average 2back-0back activation of all 949 subjects as a representative of a good executive control activation.```
+<br>&emsp; ```Within 949 subjects, with excluding criteria nbackExclude = 0 and nbackZerobackNrExclude = 0, 860 subjects remained. Then, removing subjects with activation values of NAN, 677 subjects remained. We calculated the average activation of these 677 subjects as the target state.```
 
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
 1. EnergyCal_SC_All0Initial_ActivationTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: activation```
+   <br>&emsp; ```Calculating the energy of all 949 subjects, but the target state is acquired from the 677 subjects' activation data.```
 2. EnergyCal_SC_All0Initial_ActivationTarget_VaryRho.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
 3. EnergyCal_SC_All0Initial_ActivationTarget_VaryT.m: 
@@ -32,7 +34,7 @@ Matlab code to calculate the the control energy
    <br>&emsp; ```Initial: all 0 in whole brain; Target: Motor 1```
 
 ### 5th_Extract_Behavior.R: 
-Extract behavior data (e.g., Demographics, cognition scores) for statistical analysis. In the forth step, a matrix of energy (944*233) will output. Here, make sure the subjects order of behavior is the same with the oder of energy values. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
+Extract behavior data (e.g., Demographics, cognition scores) for statistical analysis. In the forth step, a matrix of energy (949*233) will output. Here, make sure the subjects order of behavior is the same with the oder of energy values. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
 
 ### 6th_Energy_Effects.R: 
 All the statistical analysis in the paper. 
@@ -43,6 +45,7 @@ All the statistical analysis in the paper.
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy will present an age effect. Here we explored it in three different levels```
 4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) across all subjects
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., good executive control activation sate)```
+<br>&emsp; ```Two subjects did not have cognition scores, so only 947 subjects here.```
 5. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
 <br>&emsp; ```We expect a high positive correlation between control energy and distance, meaning the subjects with longer distance from current state to target state will need higher energy. Therefore, the age effect and cognition effects of distance should be similar to that of control energy.```
 6. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
