@@ -7,6 +7,7 @@ The brain needs a good activation state (e.g., activation of executive control s
 
 ### 1st_CopyMatrices: 
 Copy streamline count matrices (codes are Graham's)
+```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0.```
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m: 
 Matlab code to remove the brain stem from the matrix, so the matrix will be 233*233
