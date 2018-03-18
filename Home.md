@@ -1,7 +1,7 @@
 Welcome to the pncControlEnergy wiki!
 
-## Background: 
-The brain needs a good activation state (e.g., activation of executive control system and deactivation of default mode system) to support executive control tasks (e.g., working memory). How does the underlying white matter structure helps and constrains the brain transiting from the baseline to a good executive control activation? Here, with 949 youths aged 8-22 years and based on network control theory, we calculated the optimal input signals (i.e., control energy) to drive this transition for each subject. As 8-22 ages is a key stage characterized by rapid development of executive control, we expect the control energy will present age effect and is associated with the cognitive abilities related to executive control. 
+## Abstract: 
+The human brain needs to transition from baseline to executive system activation to support executive control tasks (e.g., working memory). However, how does white matter structure evolves to facilitate this transition to further support executive function development is not well understood. Here, with 949 youths (ages 8-22) who underwent diffusion imaging as part of the Philadelphia Neurodevelopment Cohort and based on network control theory, we calculated the optimal input signals (i.e., control energy) to drive the transition from baseline to the target state (i.e., executive system activation) for each subject. We demonstrated that with development, the transition trajectory was optimized and the control energy needed for the transition decreases. Moreover, the control energy of frontalparietal system is negatively related to execution performance. Taken together, these results reveal a possible mechanism of human brain executive function development that preferentially optimizes the transition from baseline to executive system activation state.
 
 ## Run the codes according to the order:
 
