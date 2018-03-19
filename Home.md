@@ -20,23 +20,28 @@ R code to extract average brain activation, which will be the target state of co
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
 #### FA matrices
-##### Individualized specific target
-1. EnergyCal_SC_All0Initial_ActivationTarget.m: 
+##### Individualized specific target (677 subjects in all)
+1. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget.m: 
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's specific activation as his/her own target```
+   <br>&emsp; ```Calculating the energy of all 677 subjects, but the target state is acquired from the 677 subjects' activation data.```
+2. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
+3. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
+##### Common target (949 subjects in all)
+1. EnergyCal_FA_All0Ini_ActivationTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: activation```
    <br>&emsp; ```Calculating the energy of all 949 subjects, but the target state is acquired from the 677 subjects' activation data.```
-2. EnergyCal_SC_All0Initial_ActivationTarget_VaryRho.m: 
+2. EnergyCal_FA_All0Ini_ActivationTarget_VaryRho.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
-3. EnergyCal_SC_All0Initial_ActivationTarget_VaryT.m: 
+3. EnergyCal_FA_All0Ini_ActivationTarget_VaryT.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
-4. EnergyCal_SC_All0Initial_FP1Target.m: 
+4. EnergyCal_FA_All0Ini_FP1Target.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: Frontal-parietal system 1```
-5. EnergyCal_SC_All0Initial_Visual1Target.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual 1```
-6. EnergyCal_SC_All0Initial_Motor1Target.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: Motor 1```
-##### Common target
+5. EnergyCal_FA_All0Ini_Visual1Target.m: 
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual 1``` 
 #### volume corrected matrices
-##### Individualized target
+##### Individualized specific target (677 subjects in all)
 
 ### 5th_Extract_Behavior.R: 
 Extract behavior data (e.g., Demographics, cognition scores) for statistical analysis. In the forth step, a matrix of energy (949*233) will output. Here, make sure the subjects order of behavior is the same with the oder of energy values. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
