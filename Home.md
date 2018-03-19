@@ -54,10 +54,10 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
    <br>&emsp; ```Calculating the energy of all 677 subjects. Finally, a 677*233 energy matrix was created.```
 
 ### 5th_Extract_Behavior.R: 
-Extract behavior data (e.g., Demographics, cognition scores) according to the order of subjects' matrices in 2th step. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
+Extract behavior data (e.g., Demographics, cognition scores) according to the order of subjects' matrices in 2th step. 
 
 ### 6th_Energy_Effects.R: 
-All the statistical analysis in the paper. 
+All the statistical analysis in the paper. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present highest control energy```
 2. Correlation between energy and activation across subjects at nodal level (between energy and activation, energy and abs(activation)) 
