@@ -71,7 +71,7 @@ All the statistical analysis in the paper. Generalized additive model, which ass
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
 <br>&emsp; ```One subjects did not have cognition scores, so only 676 subjects here.```
 6. Psychopathology effect (e.g., Psychosis corrtraits SR)
-##### Validation the age, cognition and psychopathology effects using volume corrected SC matrices
+##### Volume corrected SC matrices (Validate the age, cognition and psychopathology effects of FA matrices)
 7. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 8. Cognition effect of nodal average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy) across all subjects
 9. Psychopathology effect (e.g., Psychosis corrtraits SR)
