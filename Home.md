@@ -10,7 +10,8 @@ Copy streamline count matrices (codes are Graham's)
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining.```
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m: 
-Matlab code to remove the brain stem from the matrix, so the matrix will be 233*233
+Matlab code to remove the brain stem from the matrix, so the matrix will be 233*233.
+
 
 ### 3rd_Extract_Activation.R: 
 R code to extract average brain activation, which will be the target state of control analysis.
