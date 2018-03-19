@@ -15,9 +15,10 @@ Specially, a .mat file named ScanID_MatrixOrder.mat was created, containing the 
 So, in the 3rd and 5th steps, both the activation and behavior data should follow this order, then it will be easy to compare the relation between energy and activation/behavior. 
 
 ### 3rd_Extract_Activation.R: 
-R code to extract average brain activation, which will be the target state of control analysis.
-<br>&emsp; ```As working memory is a key element of executive function, we calculated the average 2back-0back activation of all 949 subjects as a representative of a good executive control activation.```
+R code to extract brain activation (677 subjects in all), which will be the target state of control analysis.
+<br>&emsp; ```As working memory is a key element of executive function, we calculated the 2back-0back activation as target state.```
 <br>&emsp; ```Inclusion criteria: within 949 subjects, with excluding criteria nbackExclude = 0 and nbackZerobackNrExclude = 0, 860 subjects remained. Then, removing subjects with activation values of NAN, 677 subjects remained. We calculated the average activation of these 677 subjects as the target state.```
+<br>&emsp; ```To simulating the truth, we set each subject's target as their specific activation data. We also explored the situation when all subjects have a common target (mean activation of all 677 subjects). ```
 
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
