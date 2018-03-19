@@ -59,7 +59,7 @@ Extract behavior data (e.g., Demographics, cognition and psychopathology scores)
 ### 6th_Extract_WholeBrainStrength.m
 We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength for FA and volume corrected SC matrices, respectively. 
 
-### 6th_Energy_Effects.R: 
+### 7th_Energy_Effects_IndividualTarget.R
 All the statistical analysis in the paper. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present highest control energy```
@@ -74,9 +74,13 @@ All the statistical analysis in the paper. Generalized additive model, which ass
 6. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
 <br>&emsp; ```8-22 ages is a stage with rapid development of executive control abilities rather than visual or motor. So, we expect the significant age effect should be specific to executive control rather than general to other abilities, such as visual and motor.```
 
-### 7th_Vary_Rho_T.R: 
+### 8th_Energy_Effects_MeanTarget.R
+
+### 9th_Vary_Rho_T_IndividualTarget.R 
 Vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
 <br>&emsp; ```Test the impact of the parameters rho and T on the results. We use this range according to Jeni's paper.```
+
+### 9th_Vary_Rho_T_MeanTarget.R
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
