@@ -67,24 +67,34 @@ All the statistical analysis in the paper. Generalized additive model, which ass
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
 2. Correlation between energy and activation across subjects at nodal level 
 3. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
-
-3. Age effect of the whole brain nodal energy, and Yeo system average energy across all subjects
+4. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy needed for the transition will decrease with development. ```
-4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) across all subjects
-<br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., good executive control activation sate)```
-<br>&emsp; ```Two subjects did not have cognition scores, so only 947 subjects here.```
-5. Correlation between control energy and distance; Age effect and Cognition effect of distance metric 
-<br>&emsp; ```We expect a high positive correlation between control energy and distance, meaning the subjects with longer distance from current state to target state will need higher energy. Therefore, the age effect and cognition effects of distance should be similar to that of control energy.```
-6. Specificity of age effect (look at if there is age effect on whole brain average energy if use visual 1 or motor 1 as target state)
-<br>&emsp; ```8-22 ages is a stage with rapid development of executive control abilities rather than visual or motor. So, we expect the significant age effect should be specific to executive control rather than general to other abilities, such as visual and motor.```
-
-### 8th_Energy_Effects_MeanTarget.R
+5. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy) at nodal and Yeo-system levels
+<br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
+<br>&emsp; ```One subjects did not have cognition scores, so only 676 subjects here.```
+6. Psychopathology effect (e.g., Psychosis corrtraits SR)
+##### Validation the age, cognition and psychopathology effects using volume corrected SC matrices
+7. Age effect of the nodal average energy, and Yeo system average energy across all subjects
+8. Cognition effect of nodal average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy) across all subjects
+9. Psychopathology effect (e.g., Psychosis corrtraits SR)
+#### 8th_Energy_Effects_MeanTarget.R
+Here, we analyzed the age effect of energy with mean activation as target state. Because all subjects use the same target rather than their specific activation, so we used all 949 subjects for analysis here. 
+1. Visualize the energy for each Yeo system 
+<br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
+2. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
+3. Age effect of the nodal average energy, and Yeo system average energy across all subjects
+<br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy, especially for frontalparietal system, needed for the transition will decrease with development. ```
+4. Age effect with an ideal executive control activation state (frontalparietal system as 1, others systems as 0, the systems were defined using Yeo 7 systems altas)
+<br>&emsp; ```We expect there will be a pretty significant negative age effect at this situation```
+5. Specificity of age effect (look at if there is age effect on whole brain average energy if using visual 1 as target state)
+<br>&emsp; ```According to Graham et al., 2017, Visual system does not develop much during 8-22 years. So, we expect the significant age effect on executive control will not present in visual system.```
 
 ### 9th_Vary_Rho_T_IndividualTarget.R 
-Vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
+For the situation with individual specific activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
 <br>&emsp; ```Test the impact of the parameters rho and T on the results. We use this range according to Jeni's paper.```
 
 ### 9th_Vary_Rho_T_MeanTarget.R
+For the situation with mean activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
