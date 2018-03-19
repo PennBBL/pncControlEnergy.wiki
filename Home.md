@@ -47,7 +47,7 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
 5. EnergyCal_FA_All0Ini_Visual1Target.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual system 1, other systems as 0.``` 
    <br>&emsp; ```Visual system was defined by Yeo-system. Visual system does not develop much in the range of 8-22 years (Graham, 2017, Current Biology), so the age effect will not be so significant compared to that when the FP 1 was used as target state.
-#### volume corrected matrices
+#### volume corrected SC matrices
 ##### Individualized specific target (677 subjects in all)
 1. EnergyCal_volNormSC_All0Ini_ActivaIndiviZScoreTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
