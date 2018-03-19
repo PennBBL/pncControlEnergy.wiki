@@ -17,9 +17,7 @@ Matlab code to remove the brain stem from the FA and volume corrected SC matrix,
 ### 3rd_Extract_Activation.R: 
 R code to extract brain activation (677 subjects in all), which will be the target state of control analysis.
 <br>&emsp; ```As working memory is a key element of executive function, we calculated the 2back-0back activation as target state.```
-<br>&emsp; ```Inclusion criteria: within 949 subjects, with excluding criteria nbackExclude = 0 and nbackZerobackNrExclude = 0, 860 subjects remained. Then, removing subjects with activation values of NAN, 677 subjects remained. We calculated the average activation of these 677 subjects as the target state.```
-<br>&emsp; ```To simulating the truth, we set each subject's target as their specific activation data. We also explored the situation when all subjects have a common target (mean activation of all 677 subjects). ```
-<br>&emsp; ```So, in this step, we saved all 677 subjects' 2back-0back activation (677*233 matrix), the mean activation and index of these 677 subjects. The order of subjects in 677*233 matrix and 677 subjects' index follows the matrix order in 2th step.```
+<br>&emsp; ```Inclusion criteria: within 949 subjects, with excluding criteria nbackExclude = 0 and nbackZerobackNrExclude = 0, 860 subjects remained. Then, removing subjects with activation values of NAN, 677 subjects remained. We saved all 677 subjects' 2back-0back activation (677*233 matrix) and their index. We also calculated the average activation of these 677 subjects. The order of subjects in 677*233 matrix and 677 subjects' index follows the matrix order in 2th step.```
 
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
