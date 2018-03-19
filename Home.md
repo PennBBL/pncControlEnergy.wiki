@@ -54,7 +54,7 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
    <br>&emsp; ```Calculating the energy of all 677 subjects. Finally, a 677*233 energy matrix was created.```
 
 ### 5th_Extract_Behavior.R: 
-Extract behavior data (e.g., Demographics, cognition scores) according to the order of subjects' matrices in 2th step. 
+Extract behavior data (e.g., Demographics, cognition and psychopathology scores) according to the order of subjects' matrices in 2th step. 
 
 ### 6th_Energy_Effects.R: 
 All the statistical analysis in the paper. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
