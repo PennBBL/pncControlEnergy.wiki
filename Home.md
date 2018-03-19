@@ -84,13 +84,12 @@ Here, we analyzed the age effect of energy with mean activation as target state.
 3. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy, especially for frontalparietal system, needed for the transition will decrease with development. ```
 4. Age effect with an ideal executive control activation state (frontalparietal system as 1, others systems as 0, the systems were defined using Yeo 7 systems altas)
-<br>&emsp; ```We expect there will be a pretty significant negative age effect at this situation```
+<br>&emsp; ```We expect there will be a pretty significant negative age effect at this situation.```
 5. Specificity of age effect (look at if there is age effect on whole brain average energy if using visual 1 as target state)
-<br>&emsp; ```According to Graham et al., 2017, Visual system does not develop much during 8-22 years. So, we expect the significant age effect on executive control will not present in visual system.```
+<br>&emsp; ```According to Graham et al., 2017, visual system does not develop much during 8-22 years. So, we expect there is no significant age effect on energy needed to transition to visual system activation.```
 
 ### 9th_Vary_Rho_T_IndividualTarget.R 
 For the situation with individual specific activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
-<br>&emsp; ```Test the impact of the parameters rho and T on the results. We use this range according to Jeni's paper.```
 
 ### 9th_Vary_Rho_T_MeanTarget.R
 For the situation with mean activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
