@@ -57,7 +57,7 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
 Extract behavior data (e.g., Demographics, cognition and psychopathology scores) according to the order of subjects' matrices in 2th step. 
 
 ### 6th_Extract_WholeBrainStrength.m
-We regressed the whole brain connection strength (i.e., the sum of all connection values) in the whole statistical analysis. Here, we extract the whole brain connection strength for FA and volume corrected SC matrices, respectively. 
+We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength for FA and volume corrected SC matrices, respectively. 
 We extract the whole brain connection strength of all 949 subjects' matrices for common target energy analysis, and extract that of matrices of 677 subjects whole have intact activation for individualized specific target energy analysis. 
 
 ### 6th_Energy_Effects.R: 
