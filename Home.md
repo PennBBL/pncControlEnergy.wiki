@@ -19,7 +19,7 @@ R code to extract brain activation (677 subjects in all), which will be the targ
 <br>&emsp; ```As working memory is a key element of executive function, we calculated the 2back-0back activation as target state.```
 <br>&emsp; ```Inclusion criteria: within 949 subjects, with excluding criteria nbackExclude = 0 and nbackZerobackNrExclude = 0, 860 subjects remained. Then, removing subjects with activation values of NAN, 677 subjects remained. We calculated the average activation of these 677 subjects as the target state.```
 <br>&emsp; ```To simulating the truth, we set each subject's target as their specific activation data. We also explored the situation when all subjects have a common target (mean activation of all 677 subjects). ```
-<br>&emsp; ```So, in this step, we saved all 677 subjects' 2back-0back activation, the mean activation and index of these 677 subjects.```
+<br>&emsp; ```So, in this step, we saved all 677 subjects' 2back-0back activation (677*233 matrix), the mean activation and index of these 677 subjects. The order of subjects in 677*233 matrix and 677 subjects' index follows the matrix order in 2th step.```
 
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
@@ -54,7 +54,7 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
    <br>&emsp; ```Calculating the energy of all 677 subjects. Finally, a 677*233 energy matrix was created.```
 
 ### 5th_Extract_Behavior.R: 
-Extract behavior data (e.g., Demographics, cognition scores) for statistical analysis. In the forth step, a matrix of energy (949*233) will output. Here, make sure the subjects order of behavior is the same with the oder of energy values. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
+Extract behavior data (e.g., Demographics, cognition scores) according to the order of subjects' matrices in 2th step. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
 
 ### 6th_Energy_Effects.R: 
 All the statistical analysis in the paper. 
