@@ -20,7 +20,7 @@ R code to extract brain activation (677 subjects in all), which will be the targ
 <br>&emsp; ```Inclusion criteria: within 949 subjects, with excluding criteria nbackExclude = 0 and nbackZerobackNrExclude = 0, 860 subjects remained. Then, removing subjects with activation values of NAN, 677 subjects remained. We saved all 677 subjects' 2back-0back activation as a 677*233 matrix and also saved their index. The index was used later to select the 677 subjects' matrices from all 949 subjects. We also calculated the average activation of these 677 subjects.```
 
 ### 4th_Energy_Calculation: 
-Matlab code to calculate the the control energy 
+Matlab code to calculate the the control energy. FA matrices were used in the main analysis and volume corrected SC matrices were used as validation. We explored two situations: 1) each subject use their own specific activation as target, so only 677 subjects who have intact activation were used; 2) mean activation of 677 subjects was used as common target for all subjects, all 949 subjects were used here.
 #### FA matrices
 ##### Individualized specific target (677 subjects in all)
 Each subject's activation was used as his/her specific target. Specially, we z-scored each subject's activation here to remove the impact of individual difference of activation, because Jeni's study demonstrated that the energy has a close relationship with the distance from initial state to target state. 
