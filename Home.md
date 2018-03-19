@@ -60,12 +60,16 @@ Extract behavior data (e.g., Demographics, cognition and psychopathology scores)
 We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength for FA and volume corrected SC matrices, respectively. 
 
 ### 7th_Energy_Effects_IndividualTarget.R
-All the statistical analysis in the paper. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
+All the statistical analysis in the paper. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
+#### Individualized specific target (677 subjects in all)
+##### FA matrices
 1. Visualize the energy for each Yeo system 
-<br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present highest control energy```
-2. Correlation between energy and activation across subjects at nodal level (between energy and activation, energy and abs(activation)) 
-3. Age effect of the whole brain average energy, nodal energy, and Yeo system average energy across all subjects
-<br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy will present an age effect. Here we explored it in three different levels```
+<br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
+2. Correlation between energy and activation across subjects at nodal level 
+3. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
+
+3. Age effect of the whole brain nodal energy, and Yeo system average energy across all subjects
+<br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy needed for the transition will decrease with development. ```
 4. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) and nodal energy (Only F1ExecCompResAccuracy) across all subjects
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., good executive control activation sate)```
 <br>&emsp; ```Two subjects did not have cognition scores, so only 947 subjects here.```
