@@ -23,7 +23,7 @@ Matlab code to calculate the the control energy
 ##### Individualized specific target (677 subjects in all)
 Each subject's activation was used as his/her specific target. Specially, we z-scored each subject's activation here to remove the impact of individual difference of activation, because Jeni's study demonstrated that the energy has a close relationship with the distance from initial state to target state. 
 1. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's specific activation as his/her own target```
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's activation as his/her own specific target```
    <br>&emsp; ```Calculating the energy of all 677 subjects, but the target state is acquired from the 677 subjects' activation data.```
 2. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
