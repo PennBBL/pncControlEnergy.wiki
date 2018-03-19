@@ -12,7 +12,7 @@ Copy FA matrices and volume corrected streamline count matrices  (codes are Grah
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m: 
 Matlab code to remove the brain stem from the FA and volume corrected SC matrix, so the matrices will be 233*233.
 <br>&emsp; ```Specially, a .mat file named ScanID_MatrixOrder.mat was created, containing the order of the matrix and this is also the order of the energy matrix created in the 4th step.```
-<br>&emsp; ```So, in the 3rd and 5th steps, both the activation and behavior data should follow this order, then it will be easy to compare the relation between energy and activation/behavior.``` 
+<br>&emsp; ```So, in the 3rd and 5th steps, both the activation and behavior data should follow this order to facilitate the comparison between energy and activation/behavior.``` 
 
 ### 3rd_Extract_Activation.R: 
 R code to extract brain activation (677 subjects in all), which will be the target state of control analysis.
