@@ -23,24 +23,26 @@ Matlab code to calculate the the control energy
 ##### Individualized specific target (677 subjects in all)
 Each subject's activation was used as his/her specific target. Specially, we z-scored each subject's activation here to remove the impact of individual difference of activation, because Jeni's study demonstrated that the energy has a close relationship with the distance from initial state to target state. 
 1. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's activation as his/her own specific target```
-   <br>&emsp; ```Calculating the energy of all 677 subjects, but the target state is acquired from the 677 subjects' activation data.```
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
+   <br>&emsp; ```Calculating the energy of all 677 subjects. Finally, a 677*233 energy matrix was created, representing the energy placed on each region for each subject to transition from initial state to target state.```
 2. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
 3. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
 ##### Common target (949 subjects in all)
 1. EnergyCal_FA_All0Ini_ActivationTarget.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: activation```
-   <br>&emsp; ```Calculating the energy of all 949 subjects, but the target state is acquired from the 677 subjects' activation data.```
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean activation of all 677 subjects who have activation in all 233 regions```
+   <br>&emsp; ```Calculating the energy of all 949 subjects. Finally, a 949*233 energy was created.```
 2. EnergyCal_FA_All0Ini_ActivationTarget_VaryRho.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: mean activation of all 677 subjects; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
 3. EnergyCal_FA_All0Ini_ActivationTarget_VaryT.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: mean activation of all 677 subjects; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range is following Jenny's paper```
 4. EnergyCal_FA_All0Ini_FP1Target.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: Frontal-parietal system 1```
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: Frontal-parietal system 1, other systems as 0.```
+   <br>&emsp; ```Frontal-parietal system was defined by Yeo-system. This is an ideal situation of executive system activation.```
 5. EnergyCal_FA_All0Ini_Visual1Target.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual 1``` 
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual system 1, other systems as 0.``` 
+   <br>&emsp; ```Visual system was defined by Yeo-system. Visual system does not develop much in the range of 8-22 years (Graham, 2017, Current Biology), so the age effect will not be so significant compared to that when the FP 1 was used as target state.
 #### volume corrected matrices
 ##### Individualized specific target (677 subjects in all)
 
