@@ -58,7 +58,6 @@ Extract behavior data (e.g., Demographics, cognition and psychopathology scores)
 
 ### 6th_Extract_WholeBrainStrength.m
 We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength for FA and volume corrected SC matrices, respectively. 
-We extract the whole brain connection strength of all 949 subjects' matrices for common target energy analysis, and extract that of matrices of 677 subjects whole have intact activation for individualized specific target energy analysis. 
 
 ### 6th_Energy_Effects.R: 
 All the statistical analysis in the paper. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
