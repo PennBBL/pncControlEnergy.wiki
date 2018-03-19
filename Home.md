@@ -21,8 +21,8 @@ R code to extract brain activation (677 subjects in all), which will be the targ
 
 ### 4th_Energy_Calculation: 
 Matlab codes to calculate the the control energy. FA matrices were used in the main analysis and volume corrected SC matrices were used as validation. We explored two situations: 1) each subject use their own specific activation as target, so only 677 subjects who have intact activation were used; 2) mean activation of 677 subjects was used as common target for all subjects, all 949 subjects were used here.
-#### FA matrices
-##### Individualized specific target (677 subjects in all)
+#### Individualized specific target (677 subjects in all)
+##### FA matrices
 Each subject's activation was used as his/her specific target. Specially, we z-scored each subject's activation here to remove the impact of individual difference of activation, because Jeni's study demonstrated that the energy has a close relationship with the distance from initial state to target state. 
 1. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
@@ -31,7 +31,12 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
    <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jenny's paper.```
 3. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jenny's paper.```
-##### Common target (949 subjects in all)
+##### volume corrected SC matrices
+1. EnergyCal_volNormSC_All0Ini_ActivaIndiviZScoreTarget.m: 
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
+   <br>&emsp; ```Calculating the energy of all 677 subjects. Finally, a 677*233 energy matrix was created.```
+#### Common target (949 subjects in all)
+##### FA matrices
 1. EnergyCal_FA_All0Ini_ActivationTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean activation of all 677 subjects who have intact activation in all 233 regions```
    <br>&emsp; ```Finally, a 949*233 energy was created.```
@@ -45,11 +50,6 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
 5. EnergyCal_FA_All0Ini_Visual1Target.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual system 1, other systems as 0.``` 
    <br>&emsp; ```Visual system was defined by Yeo-system. Visual system does not develop much in the range of 8-22 years (Graham, 2017, Current Biology), so the age effect should not be so significant compared to that when the FP 1 was used as target state.
-#### volume corrected SC matrices
-##### Individualized specific target (677 subjects in all)
-1. EnergyCal_volNormSC_All0Ini_ActivaIndiviZScoreTarget.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
-   <br>&emsp; ```Calculating the energy of all 677 subjects. Finally, a 677*233 energy matrix was created.```
 
 ### 5th_Extract_Behavior.R: 
 Extract behavior data (e.g., Demographics, cognition and psychopathology scores) according to the order of subjects' matrices in 2th step. 
