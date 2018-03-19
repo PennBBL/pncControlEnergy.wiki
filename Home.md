@@ -20,6 +20,7 @@ R code to extract average brain activation, which will be the target state of co
 ### 4th_Energy_Calculation: 
 Matlab code to calculate the the control energy 
 #### FA matrices
+##### Individualized specific target
 1. EnergyCal_SC_All0Initial_ActivationTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: activation```
    <br>&emsp; ```Calculating the energy of all 949 subjects, but the target state is acquired from the 677 subjects' activation data.```
@@ -33,7 +34,9 @@ Matlab code to calculate the the control energy
    <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual 1```
 6. EnergyCal_SC_All0Initial_Motor1Target.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: Motor 1```
+##### Common target
 #### volume corrected matrices
+##### Individualized target
 
 ### 5th_Extract_Behavior.R: 
 Extract behavior data (e.g., Demographics, cognition scores) for statistical analysis. In the forth step, a matrix of energy (949*233) will output. Here, make sure the subjects order of behavior is the same with the oder of energy values. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics.
