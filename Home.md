@@ -75,8 +75,9 @@ All the statistical analysis in the paper. Generalized additive model, which ass
 7. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 8. Cognition effect of nodal average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy) across all subjects
 9. Psychopathology effect (e.g., Psychosis corrtraits SR)
+
 #### 8th_Energy_Effects_MeanTarget.R
-Here, we analyzed the age effect of energy with mean activation as target state. Because all subjects use the same target rather than their specific activation, so we used all 949 subjects for analysis here. 
+Here, we analyzed the age effect of energy with mean activation as target state. Because all subjects use the same target rather than their specific activation, so we used all 949 subjects here. 
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
 2. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
