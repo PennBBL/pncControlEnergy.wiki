@@ -1,13 +1,14 @@
 Welcome to the pncControlEnergy wiki!
 
 ## Abstract: 
-The human brain needs to transition from baseline to executive system activation to support executive control tasks (e.g., working memory). However, how does white matter structure evolves to facilitate this transition to further support executive function development is not well understood. Here, with 949 youths (ages 8-22) who underwent diffusion imaging as part of the Philadelphia Neurodevelopment Cohort and based on network control theory, we calculated the optimal input signals (i.e., control energy) to drive the transition from baseline to the target state (i.e., executive system activation) for each subject. We demonstrated that with development, the transition trajectory was optimized and the control energy needed for the transition decreases. Moreover, the control energy of frontalparietal system is negatively related to execution performance. Taken together, these results reveal a possible mechanism of human brain executive function development that preferentially optimizes the transition from baseline to executive system activation state.
+The human brain needs to transition from baseline to executive system activation to support executive control tasks (e.g., working memory). However, how does white matter structure evolves to facilitate this transition to further support executive function development is not well understood. Here, with 803 youths (ages 8-22) who underwent diffusion imaging as part of the Philadelphia Neurodevelopment Cohort and based on network control theory, we calculated the optimal input signals (i.e., control energy) to drive the transition from baseline to the target state (i.e., executive system activation) for each subject. We demonstrated that with development, the transition trajectory was optimized and the control energy needed for the transition decreases. Moreover, the control energy of frontalparietal system is negatively related to execution performance. Taken together, these results reveal a possible mechanism of human brain executive function development that preferentially optimizes the transition from baseline to executive system activation state.
 
 ## Run the codes according to the order:
 
 ### 1st_CopyMatrices: 
 Copy FA matrices and volume corrected streamline count matrices  (codes are Graham's)
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining.```
+<br>&emsp; ```Further select subjects according to 2back-0back activation data: nbackExclude == 0; nbackZerobackNrExclude == 0, 860 subjects remaining. Then, removing 3 subjects whose activation data in 233 regions were all NAN, 857 subjects remaining. Then, we remove 10 regions with NAN in more than 9 subjects (1% subjects). Finally, we remove 54 subjects still with activation value of NAN. So, 803 subjects were used in our study.```
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m: 
 Matlab code to remove the brain stem from the FA and volume corrected SC matrix, so the matrices will be 233*233.
