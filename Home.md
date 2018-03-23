@@ -7,9 +7,9 @@ The human brain needs to transition from baseline to executive system activation
 
 ### 1st_SubjectFilter_ActivationExtract.R: 
 Select our sample according to some criteria and extract brain activation data. 
-<br>Especially, we removed 10 regions from the 233 brain regions because the data is missing in these 10 regions for more than 9 subjects (1% subjects).
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining.```
 <br>&emsp; ```Further select subjects according to 2back-0back activation data: nbackExclude == 0; nbackZerobackNrExclude == 0, 860 subjects remaining. Then, we removed 3 subjects whose activation data in 233 regions were all NAN, 857 subjects remaining. Then, we remove 10 regions, the value of which were NAN in more than 9 subjects (1% subjects). Finally, we remove 54 subjects who still have activation data with value of NAN. So, 803 subjects were used in our study.```
+<br>&emsp; ```Especially, the motivation of removing 10 regions is 1) these regions are easy to have big artifact; 2) after removing these 10 regions we can retain much more subjects. We simply set the value of these 10 regions as 0 to remove them.``` 
 
 ### 2nd_Copy_FA_volNormSC_Matrices.sh:
 Copy FA matrices and volume corrected streamline count matrices
@@ -28,9 +28,9 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
    <br>&emsp; ```Finally, a 803*233 energy matrix was created, representing the energy placed on each region for each subject to transition from initial state to target state.```
 2. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jenny's paper.```
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper.```
 3. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jenny's paper.```
+   <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper.```
 ##### volume corrected SC matrices
 1. EnergyCal_volNormSC_All0Ini_ActivaIndiviZScoreTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
