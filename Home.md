@@ -9,7 +9,7 @@ The human brain needs to transition from baseline to executive system activation
 Select our sample according to some criteria and extract brain activation data. 
 <br>Especially, we removed 10 regions from the 233 brain regions because the data is missing in these 10 regions for more than 9 subjects (1% subjects).
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining.```
-<br>&emsp; ```Further select subjects according to 2back-0back activation data: nbackExclude == 0; nbackZerobackNrExclude == 0, 860 subjects remaining. Then, we removed 3 subjects whose activation data in 233 regions were all NAN, 857 subjects remaining. Then, we remove 10 regions, the value of which were NAN in more than 9 subjects (1% subjects). Finally, we remove 54 subjects still with activation value of NAN. So, 803 subjects were used in our study.```
+<br>&emsp; ```Further select subjects according to 2back-0back activation data: nbackExclude == 0; nbackZerobackNrExclude == 0, 860 subjects remaining. Then, we removed 3 subjects whose activation data in 233 regions were all NAN, 857 subjects remaining. Then, we remove 10 regions, the value of which were NAN in more than 9 subjects (1% subjects). Finally, we remove 54 subjects who still have activation data with value of NAN. So, 803 subjects were used in our study.```
 
 ### 2nd_Copy_FA_volNormSC_Matrices.sh:
 Copy FA matrices and volume corrected streamline count matrices
