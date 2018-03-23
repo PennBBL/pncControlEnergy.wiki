@@ -5,10 +5,12 @@ The human brain needs to transition from baseline to executive system activation
 
 ## Run the codes according to the order:
 
-### 1st_CopyMatrices: 
+### 1st_SubjectFilter_ActivationExtract.R: 
 Copy FA matrices and volume corrected streamline count matrices  (codes are Graham's)
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining.```
 <br>&emsp; ```Further select subjects according to 2back-0back activation data: nbackExclude == 0; nbackZerobackNrExclude == 0, 860 subjects remaining. Then, removing 3 subjects whose activation data in 233 regions were all NAN, 857 subjects remaining. Then, we remove 10 regions with NAN in more than 9 subjects (1% subjects). Finally, we remove 54 subjects still with activation value of NAN. So, 803 subjects were used in our study.```
+
+### 2nd_Copy_FA_volNormSC_Matrices.sh:
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m: 
 Matlab code to remove the brain stem from the FA and volume corrected SC matrix, so the matrices will be 233*233.
