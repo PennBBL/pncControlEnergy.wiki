@@ -54,12 +54,11 @@ Mean activation of all 803 subjects was used as all subjects' target. We also z-
 Extract behavior data (e.g., Demographics, cognition and psychopathology scores) according to the order of subjects' matrices in 3rd step. 
 
 ### 6th_Extract_WholeBrainStrength.m
-We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength for FA and volume corrected SC matrices, respectively. 
+We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength of FA and volume corrected SC matrices, respectively. 
 
 ### 7th_Energy_Effects_IndividualTarget.R
-All the statistical analysis in the paper. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
-#### Individualized specific target 
-##### FA matrices
+Age and cognition effect of energy with individualized specific target. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
+#### FA matrices
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
 2. Correlation between energy and activation across subjects at nodal level 
@@ -70,13 +69,13 @@ All the statistical analysis in the paper. Generalized additive model, which ass
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
 <br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
 6. Psychopathology effect (e.g., Psychosis corrtraits SR)
-##### Volume corrected SC matrices (Validate the age, cognition and psychopathology effects of FA matrices)
+#### Volume corrected SC matrices (Validate the age, cognition and psychopathology effects of FA matrices)
 7. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 8. Cognition effect of nodal average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) across all subjects
 9. Psychopathology effect (e.g., Psychosis corrtraits SR)
 
 #### 8th_Energy_Effects_MeanTarget.R
-Here, we analyzed the age effect of energy with mean activation as target state. 
+Age effect of energy with mean activation target. 
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
 2. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
