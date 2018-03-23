@@ -12,7 +12,7 @@ Select our sample according to some criteria and extract brain activation data.
 <br>&emsp; ```The motivation of removing 10 regions is: 1) these regions are easy to have big artifact; 2) after removing these 10 regions we can have much more subjects. We simply set the activation value of these 10 regions as 0 to remove them.``` 
 
 ### 2nd_Copy_FA_volNormSC_Matrices.sh:
-Copy FA matrices and volume corrected streamline count matrices
+Copy FA matrices and volume corrected streamline count matrices of 803 subjects.
 
 ### 3rd_Matrix_Extraction_Remove_BrainStem.m: 
 Matlab codes to remove the brain stem from the FA and volume corrected SC matrix, so the matrices will be 233*233.
