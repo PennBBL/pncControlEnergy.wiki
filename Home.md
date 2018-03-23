@@ -16,7 +16,7 @@ Copy FA matrices and volume corrected streamline count matrices
 
 ### 3rd_Matrix_Extraction_Remove_BrainStem.m: 
 Matlab codes to remove the brain stem from the FA and volume corrected SC matrix, so the matrices will be 233*233.
-<br>; ```Specially, a .mat file named ScanID_MatrixOrder.mat was created, containing the order of all subjects' matrices and this is also the subjects' order in the energy matrix created in the 4th step.```
+<br>```Specially, a .mat file named ScanID_MatrixOrder.mat was created, containing the order of all subjects' matrices and this is also the subjects' order in the energy matrix created in the 4th step.```
 <br>Especially, here we checked the subjects' order of matrices are the same with that of activation data.
 
 ### 4th_Energy_Calculation: 
