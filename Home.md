@@ -50,7 +50,7 @@ Mean activation of all 803 subjects was used as all subjects' target. We also z-
    <br>&emsp; ```Frontal-parietal system was defined by Yeo-system. This is an ideal situation of executive system activation.```
 5. EnergyCal_FA_All0Ini_Visual1Target.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual system 1, other systems as 0.``` 
-   <br>&emsp; ```Visual system was defined by Yeo-system. Visual system does not develop much in the range of 8-22 years (Graham, 2017, Current Biology), so the age effect should not be so significant compared to that when the FP 1 was used as target state.
+   <br>&emsp; ```Visual system was defined by Yeo-system. Visual system does not develop much in the range of 8-22 years (Graham, 2017, Current Biology), so the age effect should not be so significant compared to that when the FP 1 was used as target state.```
 
 ### 5th_Extract_Behavior.R: 
 Extract behavior data (e.g., Demographics, cognition and psychopathology scores) according to the order of subjects' matrices in 3rd step. 
