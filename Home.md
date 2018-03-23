@@ -39,7 +39,7 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
 Mean activation of all 803 subjects was used as all subjects' target. We also z-scored the mean activation to keep consistence with individualized specific target analysis.
 ##### FA matrices
 1. EnergyCal_FA_All0Ini_MeanActivationTargetZScore.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean activation of all 803 subjects who have intact activation in all 233 regions```
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean activation of all 803 subjects```
    <br>&emsp; ```Finally, a 803*233 energy was created.```
 2. EnergyCal_FA_All0Ini_ActivationTarget_VaryRho.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: mean activation of all 803 subjects; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10.```
@@ -60,7 +60,7 @@ We regressed the whole brain connection strength (i.e., the sum of all connectio
 
 ### 7th_Energy_Effects_IndividualTarget.R
 All the statistical analysis in the paper. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
-#### Individualized specific target (677 subjects in all)
+#### Individualized specific target 
 ##### FA matrices
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
@@ -68,17 +68,17 @@ All the statistical analysis in the paper. Generalized additive model, which ass
 3. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
 4. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy needed for the transition will decrease with development. ```
-5. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy) at nodal and Yeo-system levels
+5. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) at nodal and Yeo-system levels
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
-<br>&emsp; ```One subjects did not have cognition scores, so only 676 subjects here.```
+<br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
 6. Psychopathology effect (e.g., Psychosis corrtraits SR)
 ##### Volume corrected SC matrices (Validate the age, cognition and psychopathology effects of FA matrices)
 7. Age effect of the nodal average energy, and Yeo system average energy across all subjects
-8. Cognition effect of nodal average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy) across all subjects
+8. Cognition effect of nodal average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) across all subjects
 9. Psychopathology effect (e.g., Psychosis corrtraits SR)
 
 #### 8th_Energy_Effects_MeanTarget.R
-Here, we analyzed the age effect of energy with mean activation as target state. Because all subjects use the same target rather than their specific activation, so we used all 949 subjects here. 
+Here, we analyzed the age effect of energy with mean activation as target state. 
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
 2. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
