@@ -34,13 +34,11 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
 ##### volume corrected SC matrices
 1. EnergyCal_volNormSC_All0Ini_ActivaIndiviZScoreTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
-   <br>&emsp; ```Finally, a 803*233 energy matrix was created.```
 #### Common target 
 Mean activation of all 803 subjects was used as all subjects' target. We also z-scored the mean activation to keep consistence with individualized specific target analysis.
 ##### FA matrices
 1. EnergyCal_FA_All0Ini_MeanActivationTargetZScore.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean activation of all 803 subjects```
-   <br>&emsp; ```Finally, a 803*233 energy was created.```
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean activation of all 803 subjects````
 2. EnergyCal_FA_All0Ini_ActivationTarget_VaryRho.m: 
    <br>&emsp; ```Initial: all 0 in whole brain; Target: mean activation of all 803 subjects; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10.```
 3. EnergyCal_FA_All0Ini_ActivationTarget_VaryT.m: 
