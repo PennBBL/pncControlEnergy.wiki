@@ -74,7 +74,7 @@ Age and cognition effect of energy with individualized specific target. Generali
 8. Cognition effect of nodal average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) across all subjects
 9. Psychopathology effect (e.g., Psychosis corrtraits SR)
 
-#### 8th_Energy_Effects_MeanTarget.R
+### 8th_Energy_Effects_MeanTarget.R
 Age effect of energy with mean activation target. 
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
