@@ -36,7 +36,7 @@ Matlab codes to calculate the control energy. FA matrices were used in the main 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
 
 ### 5th_Extract_Behavior.R: 
-Extract behavior data (e.g., Demographics, cognition and psychopathology scores) according to the order of subjects' matrices in 3rd step. 
+Extract behavior data (e.g., Demographics and cognition scores) according to the order of subjects' matrices in 3rd step. 
 
 ### 6th_Extract_WholeBrainStrength.m
 We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength of FA and volume corrected SC matrices, respectively. 
