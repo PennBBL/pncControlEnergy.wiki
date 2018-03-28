@@ -49,15 +49,14 @@ Age and cognition effect of energy with individualized specific target. FA matri
 3. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
 4. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy needed for the transition will decrease with development. ```
-5. Cognition effect of whole brain average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) at nodal and Yeo-system levels
+5. Cognition (Metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) effect of Yeo system average energy across all subjects
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
 <br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
-6. Psychopathology effect (e.g., Psychosis corrtraits SR)
 
 ### 8th_Energy_Effects_IndividualTarget_Validation.R
 #### Volume corrected SC matrices (Validate the age and cognition effects of FA matrices)
 1. Age effect of the nodal average energy, and Yeo system average energy across all subjects
-2. Cognition effect of nodal average energy (Accuracy metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) across all subjects
+2. Cognition (Metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) effect of Yeo system average energy across all subjects
 
 ### 9th_Vary_Rho_T_IndividualTarget.R 
 For the situation with individual specific activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
