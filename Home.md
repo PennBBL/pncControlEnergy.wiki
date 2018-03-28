@@ -45,8 +45,8 @@ We regressed the whole brain connection strength (i.e., the sum of all connectio
 Age and cognition effect of energy with individualized specific target. FA matrices were used here as main results, which is consistent with our previous work (Graham et al., Current Biology, 2017). Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
-2. Correlation between energy and activation across subjects at nodal level 
-3. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
+2. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
+3. Correlation between energy and activation across subjects at nodal level 
 4. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy needed for the transition will decrease with development. ```
 5. Cognition (Metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) effect of Yeo system average energy across all subjects
