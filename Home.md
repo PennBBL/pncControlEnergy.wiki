@@ -21,9 +21,8 @@ Matlab codes to remove the brain stem from the FA and volume corrected SC matric
 <br>&emsp; ```A .mat file named ScanID_MatrixOrder.mat was created, containing the order of all subjects' matrices and this is also the subjects' order in the energy matrix created in the 4th step.```
 
 ### 4th_Energy_Calculation: 
-Matlab codes to calculate the control energy. FA matrices were used in the main analysis and volume corrected SC matrices were used as validation. We explored two situations: 1) each subject use their own specific activation as target; 2) mean activation was used as common target for all subjects.
-#### Individualized specific target 
-Each subject's activation was used as his/her specific target. Specially, we z-scored each subject's activation here to remove the impact of individual difference of activation, because Jeni's study demonstrated that the energy has a close relationship with the distance from initial state to target state. 
+Matlab codes to calculate the control energy. FA matrices were used in the main analysis and volume corrected SC matrices were used as validation. 
+<br>Each subject's activation was used as his/her specific target. Specially, we z-scored each subject's activation here to remove the impact of individual difference of activation, because Jeni's study demonstrated that the energy has a close relationship with the distance from initial state to target state. 
 ##### FA matrices
 1. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
