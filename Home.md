@@ -54,22 +54,11 @@ Age and cognition effect of energy with individualized specific target. Generali
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
 <br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
 6. Psychopathology effect (e.g., Psychosis corrtraits SR)
+
+### 8th_Energy_Effects_IndividualTarget.R
 #### Volume corrected SC matrices (Validate the age, cognition and psychopathology effects of FA matrices)
 7. Age effect of the nodal average energy, and Yeo system average energy across all subjects
-8. Cognition effect of nodal average energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) and nodal energy (Accuracy metrics: overall accuracy, F1ExecCompResAccuracy, F3MemoryAccuracy) across all subjects
-9. Psychopathology effect (e.g., Psychosis corrtraits SR)
-
-### 8th_Energy_Effects_MeanTarget.R
-Age effect of energy with mean activation target. 
-1. Visualize the energy for each Yeo system 
-<br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
-2. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
-3. Age effect of the nodal average energy, and Yeo system average energy across all subjects
-<br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy, especially for frontalparietal system, needed for the transition will decrease with development. ```
-4. Age effect with an ideal executive control activation state (frontalparietal system as 1, others systems as 0, the systems were defined using Yeo 7 systems altas)
-<br>&emsp; ```We expect there will be a pretty significant negative age effect at this situation.```
-5. Specificity of age effect (look at if there is age effect on whole brain average energy if using visual 1 as target state)
-<br>&emsp; ```According to Graham et al., 2017, visual system does not develop much during 8-22 years. So, we expect there is no significant age effect on energy needed to transition to visual system activation.```
+8. Cognition effect of nodal average energy (Accuracy metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) across all subjects
 
 ### 9th_Vary_Rho_T_IndividualTarget.R 
 For the situation with individual specific activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
