@@ -55,8 +55,8 @@ Age and cognition effect of energy with individualized specific target. Generali
 <br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
 6. Psychopathology effect (e.g., Psychosis corrtraits SR)
 
-### 8th_Energy_Effects_IndividualTarget.R
-#### Volume corrected SC matrices (Validate the age, cognition and psychopathology effects of FA matrices)
+### 8th_Energy_Effects_IndividualTarget_Validation.R
+#### Volume corrected SC matrices (Validate the age and cognition effects of FA matrices)
 7. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 8. Cognition effect of nodal average energy (Accuracy metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) across all subjects
 
