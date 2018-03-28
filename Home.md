@@ -42,7 +42,7 @@ Extract behavior data (e.g., Demographics, cognition and psychopathology scores)
 We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength of FA and volume corrected SC matrices, respectively. 
 
 ### 7th_Energy_Effects_IndividualTarget.R
-Age and cognition effect of energy with individualized specific target. FA matrices were used here as main results. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
+Age and cognition effect of energy with individualized specific target. FA matrices were used here as main results consistent with our previous work (Graham et al., Current Biology, 2017). Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
 2. Correlation between energy and activation across subjects at nodal level 
