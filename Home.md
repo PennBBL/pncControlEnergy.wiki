@@ -42,8 +42,7 @@ Extract behavior data (e.g., Demographics, cognition and psychopathology scores)
 We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength of FA and volume corrected SC matrices, respectively. 
 
 ### 7th_Energy_Effects_IndividualTarget.R
-Age and cognition effect of energy with individualized specific target. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
-#### FA matrices
+Age and cognition effect of energy with individualized specific target. FA matrices were used here as main results. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
 2. Correlation between energy and activation across subjects at nodal level 
@@ -57,14 +56,11 @@ Age and cognition effect of energy with individualized specific target. Generali
 
 ### 8th_Energy_Effects_IndividualTarget_Validation.R
 #### Volume corrected SC matrices (Validate the age and cognition effects of FA matrices)
-7. Age effect of the nodal average energy, and Yeo system average energy across all subjects
-8. Cognition effect of nodal average energy (Accuracy metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) across all subjects
+1. Age effect of the nodal average energy, and Yeo system average energy across all subjects
+2. Cognition effect of nodal average energy (Accuracy metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) across all subjects
 
 ### 9th_Vary_Rho_T_IndividualTarget.R 
 For the situation with individual specific activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
-
-### 9th_Vary_Rho_T_MeanTarget.R
-For the situation with mean activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
