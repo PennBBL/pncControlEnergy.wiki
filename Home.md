@@ -34,21 +34,6 @@ Each subject's activation was used as his/her specific target. Specially, we z-s
 ##### volume corrected SC matrices
 1. EnergyCal_volNormSC_All0Ini_ActivaIndiviZScoreTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
-#### Common target 
-Mean activation of all 803 subjects was used as all subjects' target. We also z-scored the mean activation to keep consistence with individualized specific target analysis.
-##### FA matrices
-1. EnergyCal_FA_All0Ini_MeanActivationTargetZScore.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean activation of all 803 subjects```
-2. EnergyCal_FA_All0Ini_ActivationTarget_VaryRho.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: mean activation of all 803 subjects; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10.```
-3. EnergyCal_FA_All0Ini_ActivationTarget_VaryT.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: mean activation of all 803 subjects; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10.```
-4. EnergyCal_FA_All0Ini_FP1Target.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: Frontal-parietal system 1, other systems as 0.```
-   <br>&emsp; ```Frontal-parietal system was defined by Yeo-system. This is an ideal situation of executive system activation.```
-5. EnergyCal_FA_All0Ini_Visual1Target.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: Visual system 1, other systems as 0.``` 
-   <br>&emsp; ```Visual system was defined by Yeo-system. Visual system does not develop much in the range of 8-22 years (Graham, 2017, Current Biology), so the age effect should not be so significant compared to that when the FP 1 was used as target state.```
 
 ### 5th_Extract_Behavior.R: 
 Extract behavior data (e.g., Demographics, cognition and psychopathology scores) according to the order of subjects' matrices in 3rd step. 
