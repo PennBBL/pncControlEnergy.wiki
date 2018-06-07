@@ -8,7 +8,7 @@ The human brain needs to transition from baseline to executive system activation
 ### 1st_SubjectFilter_BehaviorActivationExtract.R: 
 Select our sample according to some criteria and extract brain activation data. 
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining, which were used in our study.```
-<br>&emsp; ```Further select subjects who have 2back-0back activation data: nbackExclude == 0; nbackZerobackNrExclude == 0, 860 subjects remaining. Then, we removed 3 subjects whose activation data in 233 regions were all NAN, 677 subjects remaining. The mean activation of these 677 subjects were calculated and used as the target state for all 949 subjects in the following control analysis.```
+<br>&emsp; ```Further calculating the mean working memory activation (2back-0back contrast) of all 949 subjects, which was used as the target state for all subjects in the following control analysis. Based on the criteria nbackExclude == 0 and nbackZerobackNrExclude == 0, only 860 subjects' activation data was available. And 183 subjects have NAN values which was caused by failure to cover the whole brain during scanning. Finally, the activation data of 677 subjects were averaged.``` 
 <br>&emsp; ```The activation value of NAN is because of the scanning failed to cover the whole brain.``` 
 <br>&emsp; ```Extracting demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
 
@@ -16,8 +16,7 @@ Select our sample according to some criteria and extract brain activation data.
 Copying FA matrices and removing the brain stem from the matrix for all 949 subjects, resulting of a 233*233 matrix for each subject.
 
 ### 3rd_Energy_Calculation: 
-Matlab codes to calculate the control energy.  
-<br>Each subject's activation was used as his/her specific target. 
+Matlab codes to calculate the control energy. All subjects mean activation was used as his/her specific target. 
 ##### FA matrices
 1. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
