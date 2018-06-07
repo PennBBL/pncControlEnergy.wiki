@@ -42,13 +42,16 @@ Age and cognition effect of energy. Generalized additive model, which assesses a
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
 <br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
 
-### 6th_Energy_Effects_IndividualTarget_Validation.R
-#### Volume corrected SC matrices (Validate the age and cognition effects of FA matrices)
-1. Age effect of the nodal average energy, and Yeo system average energy across all subjects
-2. Cognition (Metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) effect of Yeo system average energy across all subjects
+### 6th_AgeCognitionEffects_Validation
+#### Controlling confounding factors
+1. Test whether the age and cognition effects exist in the null networks that preserves nodal degree and strength but destroy the topological structure, to demonstrate the age and cognition effects were related to the topological structure of brain networks.
+2. Test whether the age/cognition effects exist after shuffling the target state across the nodes, to demonstrate the age and cognition effects of energy were specific to working memory target state.
+3. Test whether the age/cognition effects exist after controlling average controllability, modal controllability and modularity accordingly.
+4. There is no correlation between energy and activation across all subjects, therefore, the age and cognition effects were not related to the activation.
+5. Varying rho and T parameters to see whether the age and cognition effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
 
-### 7th_Vary_Rho_T_IndividualTarget.R 
-For the situation with individual specific activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
+### 7th_PredictAge
+
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
