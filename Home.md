@@ -12,13 +12,8 @@ Select our sample according to some criteria and extract brain activation data.
 <br>&emsp; ```The activation value of NAN is because of the scanning failed to cover the whole brain.``` 
 <br>&emsp; ```Extracting demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
 
-### 2nd_Copy_FA_volNormSC_Matrices.sh:
-Copy FA matrices and volume corrected streamline count matrices of 803 subjects.
-
-### 3rd_Matrix_Extraction_Remove_BrainStem.m: 
-Matlab codes to remove the brain stem from the FA and volume corrected SC matrices, so the matrices will be 233*233.
-<br>Here we checked the subjects' order of matrices are the same with that of activation data.
-<br>&emsp; ```A .mat file named ScanID_MatrixOrder.mat was created, containing the order of all subjects' matrices and this is also the subjects' order in the energy matrix created in the 4th step.```
+### 2nd_Matrix_Extraction_Remove_BrainStem.m 
+Copying FA matrices and removing the brain stem from the matrix for all 949 subjects, resulting of a 233*233 matrix for each subject.
 
 ### 4th_Energy_Calculation: 
 Matlab codes to calculate the control energy. FA matrices were used in the main analysis and volume corrected SC matrices were used as validation. 
