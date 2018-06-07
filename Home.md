@@ -17,7 +17,7 @@ Copying FA matrices and removing the brain stem from the matrix for all 949 subj
 
 ### 3rd_Energy_Calculation: 
 Matlab codes to calculate the control energy. All subjects mean activation was used as his/her specific target. 
-1. EEnergyCal_FA_All0Ini_ActivaMeanTarget.m 
+1. EnergyCal_FA_All0Ini_ActivaMeanTarget.m 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean working memory activation. ```
    <br>&emsp; ```Finally, a 949*233 energy matrix was created, representing the energy placed on each region for each subject to transition from initial state to target state.```
 2. EnergyCal_FA_All0Ini_ActivaMeanTarget_NullNetworks.m
