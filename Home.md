@@ -16,7 +16,7 @@ Select our sample according to some criteria and extract brain activation data.
 Copying FA matrices and removing the brain stem from the matrix for all 949 subjects, resulting of a 233*233 matrix for each subject.
 
 ### 3rd_Energy_Calculation: 
-Matlab codes to calculate the control energy. All subjects mean activation was used as his/her specific target. 
+Matlab codes to calculate the control energy. All subjects mean activation was used as his/her specific target. FA matrices were used here as main results, which is consistent with our previous work (Graham et al., Current Biology, 2017; Gu et al., NeuroImage, 2017; Jeni et al., 2018). 
 1. EnergyCal_FA_All0Ini_ActivaMeanTarget.m 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean working memory activation. ```
    <br>&emsp; ```Finally, a 949*233 energy matrix was created, representing the energy placed on each region for each subject to transition from initial state to target state.```
@@ -32,15 +32,13 @@ Matlab codes to calculate the control energy. All subjects mean activation was u
 ### 4th_Extract_WholeBrainStrength.m
 We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength of FA matrices. 
 
-### 5th_Energy_Effects_IndividualTarget.R
-Age and cognition effect of energy with individualized specific target. FA matrices were used here as main results, which is consistent with our previous work (Graham et al., Current Biology, 2017). Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
+### 5th_Energy_AgeCognition_Effects.R
+Age and cognition effect of energy. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
-2. Correlation between energy and distance (i.e., the sum of the distance between current state and target state across the time)
-3. Correlation between energy and activation across subjects at nodal level 
-4. Age effect of the nodal average energy, and Yeo system average energy across all subjects
+2. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 <br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy needed for the transition will decrease with development. ```
-5. Cognition (Metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) effect of Yeo system average energy across all subjects
+3. Cognition (i.e., n-back in-scanner task performance) effect of Yeo system average energy across all subjects
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
 <br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
 
