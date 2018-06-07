@@ -15,9 +15,9 @@ Select our sample according to some criteria and extract brain activation data.
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m 
 Copying FA matrices and removing the brain stem from the matrix for all 949 subjects, resulting of a 233*233 matrix for each subject.
 
-### 4th_Energy_Calculation: 
-Matlab codes to calculate the control energy. FA matrices were used in the main analysis and volume corrected SC matrices were used as validation. 
-<br>Each subject's activation was used as his/her specific target. Specially, we z-scored each subject's activation here to remove the impact of individual difference of activation, because Jeni's study demonstrated that the energy has a close relationship with the distance from initial state to target state. 
+### 3rd_Energy_Calculation: 
+Matlab codes to calculate the control energy.  
+<br>Each subject's activation was used as his/her specific target. 
 ##### FA matrices
 1. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget.m: 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
