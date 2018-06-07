@@ -10,6 +10,7 @@ Select our sample according to some criteria and extract brain activation data.
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining, which were used in our study.```
 <br>&emsp; ```Further select subjects who have 2back-0back activation data: nbackExclude == 0; nbackZerobackNrExclude == 0, 860 subjects remaining. Then, we removed 3 subjects whose activation data in 233 regions were all NAN, 677 subjects remaining. The mean activation of these 677 subjects were calculated and used as the target state for all 949 subjects in the following control analysis.```
 <br>&emsp; ```The activation value of NAN is because of the scanning failed to cover the whole brain.``` 
+<br>&emsp; ```Extracting demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
 
 ### 2nd_Copy_FA_volNormSC_Matrices.sh:
 Copy FA matrices and volume corrected streamline count matrices of 803 subjects.
