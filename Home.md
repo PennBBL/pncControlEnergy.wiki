@@ -17,25 +17,22 @@ Copying FA matrices and removing the brain stem from the matrix for all 949 subj
 
 ### 3rd_Energy_Calculation: 
 Matlab codes to calculate the control energy. All subjects mean activation was used as his/her specific target. 
-##### FA matrices
-1. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
-   <br>&emsp; ```Finally, a 803*233 energy matrix was created, representing the energy placed on each region for each subject to transition from initial state to target state.```
-2. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; Rho: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter rho.```
-3. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
-   <br>&emsp; ```Initial: all 0 in whole brain; Target: each subject's specific z-scored activation; T: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter T.```
-##### volume corrected SC matrices
-1. EnergyCal_volNormSC_All0Ini_ActivaIndiviZScoreTarget.m: 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: each subject's z-scored activation as his/her own specific target```
+1. EEnergyCal_FA_All0Ini_ActivaMeanTarget.m 
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean working memory activation. ```
+   <br>&emsp; ```Finally, a 949*233 energy matrix was created, representing the energy placed on each region for each subject to transition from initial state to target state.```
+2. EnergyCal_FA_All0Ini_ActivaMeanTarget_NullNetworks.m
+   <br>&emsp; ```Compared to 1, here we used null networks that preserves the nodal degree and strength but destroys the network topology structure. Repeated 100 times. Null networks were created using the BCT function null_model_und_sign.m.```
+3. EnergyCal_FA_All0Ini_ActivaMeanTargetRandom.m
+   <br>&emsp; ```Compared to 1, here we shuffled the mean activation across nodes. Repeated 100 times.```
+4. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
+   <br>&emsp; ```Try different Rho parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter rho.```
+5. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
+   <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter T.```
 
-### 5th_Extract_Behavior.R: 
-Extract behavior data (e.g., Demographics and cognition scores) according to the order of subjects' matrices in 3rd step. 
+### 4th_Extract_WholeBrainStrength.m
+We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength of FA matrices. 
 
-### 6th_Extract_WholeBrainStrength.m
-We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength of FA and volume corrected SC matrices, respectively. 
-
-### 7th_Energy_Effects_IndividualTarget.R
+### 5th_Energy_Effects_IndividualTarget.R
 Age and cognition effect of energy with individualized specific target. FA matrices were used here as main results, which is consistent with our previous work (Graham et al., Current Biology, 2017). Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
@@ -47,12 +44,12 @@ Age and cognition effect of energy with individualized specific target. FA matri
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
 <br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
 
-### 8th_Energy_Effects_IndividualTarget_Validation.R
+### 6th_Energy_Effects_IndividualTarget_Validation.R
 #### Volume corrected SC matrices (Validate the age and cognition effects of FA matrices)
 1. Age effect of the nodal average energy, and Yeo system average energy across all subjects
 2. Cognition (Metrics: OverallAccuracy, F1ExecCompResAccuracy, F2SocialCogAccuracy, F3MemoryAccuracy) effect of Yeo system average energy across all subjects
 
-### 9th_Vary_Rho_T_IndividualTarget.R 
+### 7th_Vary_Rho_T_IndividualTarget.R 
 For the situation with individual specific activation as target state, we vary rho and T parameters to see whether the age effects still exist. The range of both rho and T is [0.1 0.2 0.5 0.8 1 2 5 8 10].
 
 ## Note:
