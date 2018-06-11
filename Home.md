@@ -31,7 +31,7 @@ Matlab codes to calculate the control energy. Mean working memory activation was
    <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter T.```
 
 ### 4th_Extract_WholeBrainStrength.m
-We regressed the whole brain connection strength (i.e., the sum of all connection values) in all the statistical analysis. Here, we extract the whole brain connection strength of FA matrices. 
+Extracting the total connection strength (i.e., the sum of all connection values) of FA matrices, which was used as covariate in the statistical analysis. 
 
 ### 5th_Energy_AgeCognition_Effects.R
 Age and cognition effect of energy. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
