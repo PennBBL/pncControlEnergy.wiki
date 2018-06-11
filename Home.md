@@ -56,7 +56,7 @@ Varying rho and T parameters to see whether the age and cognition effects still 
 1. 1st_EnergyAgeCognition_SaveMat.R:
 <br>&emsp; ```Extracting energy, demographics, cognition and total network strength for prediction analysis.```
 2. 2nd_AgePrediction_Energy_2Fold.py
-<br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, split half/2-fold cross validation.```
+<br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, split half/2-fold cross validation. We first sorted the subjects according to the age and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...).```
 3. 3th_Prediction_Sig_Specificity.m
 <br>&emsp; ```Test the correlation between actual and predicted scores controlling age, sex, handedness, head motion during diffusion scanning, total brain volume and total connection strength.```
 4. 4th_Weight_AllSubjects.py
