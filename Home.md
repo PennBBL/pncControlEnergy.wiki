@@ -20,7 +20,9 @@ Matlab codes to calculate the control energy. Mean working memory activation was
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean working memory activation. ```
    <br>&emsp; ```Finally, a 949*233 energy matrix was created, representing the energy placed on each region for each subject to transition from initial state to target state.```
 2. EnergyCal_FA_All0Ini_ActivaMeanTarget_NullNetworks.m
-   <br>&emsp; ```Compared to 1, here we used null networks that preserves the nodal degree and strength but destroys the network topology structure. Repeated 100 times. Null networks were created using the BCT function null_model_und_sign.m.```
+   <br>&emsp; ```Compared to 1, here we used null networks that simultaneously preserves the degree and strength distribution but destroys the network topology structure. Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/).```
+2. EnergyCal_FA_All0Ini_ActivaMeanTarget_NullNetworks_PreservingDegree.m
+   <br>&emsp; ```Compared to 1, here we used null networks that only preserves the degree distribution but destroys the network topology structure. Repeated 100 times.```
 3. EnergyCal_FA_All0Ini_ActivaMeanTargetRandom.m
    <br>&emsp; ```Compared to 1, here we shuffled the mean activation across nodes. Repeated 100 times.```
 4. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
