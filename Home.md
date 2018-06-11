@@ -6,10 +6,9 @@ The human brain needs to transition from baseline to executive system activation
 ## Run the codes according to the order:
 
 ### 1st_SubjectFilter_BehaviorActivationExtract.R: 
-Select our sample according to some criteria and extract brain activation data. 
+Selecting our sample (i.e., 949 subjects), and extracting brain activation data and behavior data. 
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Finally, 949 subjects remaining, which were used in our study.```
-<br>&emsp; ```Further calculating the mean working memory activation (2back-0back contrast) of all 949 subjects, which was used as the target state for all subjects in the following control analysis. Based on the criteria nbackExclude == 0 and nbackZerobackNrExclude == 0, only 860 subjects' activation data was available. And 183 subjects have NAN values which was caused by failure to cover the whole brain during scanning. Finally, the activation data of 677 subjects were averaged.``` 
-<br>&emsp; ```The activation value of NAN is because of the scanning failed to cover the whole brain.``` 
+<br>&emsp; ```Further calculating the mean working memory activation (2back-0back contrast) of all 949 subjects, which was used as all subjects' target state in the following control analysis. Based on the criteria nbackExclude == 0 and nbackZerobackNrExclude == 0, only 860 subjects' activation data was available. And 183 subjects have NAN values which was caused by failure to cover the whole brain during scanning. Finally, the activation data of 677 subjects were averaged.```  
 <br>&emsp; ```Extracting demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m 
