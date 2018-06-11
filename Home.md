@@ -37,11 +37,11 @@ Extracting the total connection strength (i.e., the sum of all connection values
 Age and cognition effect of energy. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
-2. Age effect of the nodal average energy, and Yeo system average energy across all subjects
-<br>&emsp; ```As 8-22 ages is characterized rapid development of executive control, we expect the control energy needed for the transition will decrease with development. ```
+2. Age effect of the energy at both nodal and Yeo system level across all subjects
+<br>&emsp; ```As 8-23 ages is characterized rapid development of executive control, we expect the control energy needed for the transition changes with development. ```
 3. Cognition (i.e., n-back in-scanner task performance) effect of Yeo system average energy across all subjects
 <br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
-<br>&emsp; ```One subjects did not have cognition scores, so only 802 subjects here.```
+<br>&emsp; ```23 subjects did not have cognition scores, so only 926 subjects here.```
 
 ### 6th_AgeCognitionEffects_Validation
 #### Controlling confounding factors
