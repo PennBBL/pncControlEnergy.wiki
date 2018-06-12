@@ -15,7 +15,7 @@ Selecting our sample (i.e., 949 subjects), and extracting brain activation data 
 Copying FA matrices and removing the brain stem from the matrix for all 949 subjects, resulting in a 233*233 matrix for each subject.
 
 ### 3rd_Energy_Calculation: 
-Matlab codes to calculate the control energy. Mean working memory activation was used as all subjects' target. FA matrices were used, which is consistent with our previous work (Graham et al., Current Biology, 2017; Gu et al., NeuroImage, 2017; Jeni et al., 2018). 
+Matlab codes to calculate the control energy. Mean working memory activation was used as all subjects' target state. FA matrices were used, which is consistent with our previous works (Graham et al., Current Biology, 2017; Gu et al., NeuroImage, 2017; Jeni et al., 2018). 
 1. EnergyCal_FA_All0Ini_ActivaMeanTarget.m 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean working memory activation. ```
    <br>&emsp; ```Finally, a 949*233 energy matrix was created, representing the energy placed on each region for each subject to transition from initial state to target state.```
