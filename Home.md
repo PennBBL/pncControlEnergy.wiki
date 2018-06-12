@@ -12,7 +12,7 @@ Selecting our sample (i.e., 949 subjects), and extracting brain activation data 
 <br>&emsp; ```Finally, extracting demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m 
-Copying FA matrices and removing the brain stem from the matrix for all 949 subjects, resulting of a 233*233 matrix for each subject.
+Copying FA matrices and removing the brain stem from the matrix for all 949 subjects, resulting in a 233*233 matrix for each subject.
 
 ### 3rd_Energy_Calculation: 
 Matlab codes to calculate the control energy. Mean working memory activation was used as all subjects' target. FA matrices were used, which is consistent with our previous work (Graham et al., Current Biology, 2017; Gu et al., NeuroImage, 2017; Jeni et al., 2018). 
