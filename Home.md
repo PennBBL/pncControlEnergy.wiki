@@ -38,14 +38,21 @@ Age and cognition effect of energy. Generalized additive model, which assesses a
 2. Age effect of the energy at both nodal and Yeo system level across all subjects
 <br>&emsp; ```As 8-23 ages is characterized rapid development of executive control, we expect the control energy needed for the transition changes with development. ```
 3. Cognition (i.e., n-back in-scanner working memory task performance) effect of Yeo system average energy across all subjects
-<br>&emsp; ```We expect subjects with better executive abilities need less energy to arrive the target state (i.e., executive control activation sate)```
+<br>&emsp; ```We expect subjects with better working memory performance need less energy to arrive the target state (i.e., mean working memory activation)```
 <br>&emsp; ```23 subjects did not have cognition scores, so only 926 subjects here.```
 
 ### 6th_AgeCognitionEffects_Validation
 #### Controlling confounding factors
-1. Test whether the age and cognition effects exist in the null networks that preserves distribution of degree and strength but destroy the topological structure, to demonstrate the age and cognition effects were related to the topological structure of brain networks.
-2. Test whether the age/cognition effects exist after shuffling the target state across the nodes, to demonstrate the age and cognition effects of energy were specific to working memory target state.
-3. Test whether the age/cognition effects exist after controlling average controllability, modal controllability or modularity Q index accordingly.
+1. 1st_Energy_Effects_NullNetworks.R 
+Test whether the age and cognition effects exist in the null networks that preserves distribution of degree and strength but destroys the topological structure, to demonstrate the age and cognition effects were related to the topological structure of brain networks.
+2. 2nd_Energy_Effects_ShuffledTarget.R
+Test whether the age/cognition effects exist after shuffling the target state across the nodes, to demonstrate the age and cognition effects of energy were specific to working memory target state.
+3. 4th_Energy_Effects_RegressAvgCon.R
+Test whether the age/cognition effects exist after controlling average controllability.
+4. 5th_Energy_Effects_RegressModCon.R
+Test whether the age/cognition effects exist after controlling modal controllability.
+5. 7th_Energy_Effects_RegressModularity.R
+Test whether the age/cognition effects exist after controlling modularity Q index.
 
 ### 7th_Vary_Rho_T_AgeCognitionEffects.R
 Varying rho and T parameters to see whether the age and cognition effects still exist. The range of both rho and T were both [0.1 0.2 0.5 0.8 1 2 5 8 10].
@@ -56,11 +63,11 @@ Varying rho and T parameters to see whether the age and cognition effects still 
 2. 2nd_AgePrediction_Energy_2Fold.py
 <br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, split half/2-fold cross validation. We first sorted the subjects according to the age and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...).```
 3. 3th_Prediction_Sig_Specificity.m
-<br>&emsp; ```Test the correlation between actual and predicted scores controlling age, sex, handedness, head motion during diffusion scanning, total brain volume and total connection strength.```
+<br>&emsp; ```Calculating the correlation between actual and predicted scores controlling age, sex, handedness, head motion during diffusion scanning, total brain volume and total connection strength.```
 4. 4th_Weight_AllSubjects.py
-<br>&emsp; ```Using all subjects to calculate a contribution map.```
+<br>&emsp; ```Using all subjects to calculate a prediction contribution map.```
 5. 5th_AgePrediction_Energy_2Fold_RandomCV.py
-<br>&emsp; ```Validate the prediction using multiple times random split half.```
+<br>&emsp; ```Validate the prediction using random split half, which was repeated 20 times and then be averaged.```
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
