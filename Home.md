@@ -46,15 +46,15 @@ Age and cognition effect of energy. Generalized additive model, which assesses a
 ### 6th_AgeCognitionEffects_Validation
 #### Controlling confounding factors
 1. 1st_Energy_Effects_NullNetworks.R 
-Test whether the age and cognition effects exist in the null networks that preserves distribution of degree and strength but destroys the topological structure, to demonstrate the age and cognition effects were related to the topological structure of brain networks.
+<br>&emsp; ```Test whether the age and cognition effects exist in the null networks that preserves distribution of degree and strength but destroys the topological structure, to demonstrate the age and cognition effects were related to the topological structure of brain networks.```
 2. 2nd_Energy_Effects_ShuffledTarget.R
-Test whether the age/cognition effects exist after shuffling the target state across the nodes, to demonstrate the age and cognition effects of energy were specific to working memory target state.
+<br>&emsp; ```Test whether the age/cognition effects exist after shuffling the target state across the nodes, to demonstrate the age and cognition effects of energy were specific to working memory target state.```
 3. 4th_Energy_Effects_RegressAvgCon.R
-Test whether the age/cognition effects exist after controlling average controllability.
+<br>&emsp; ```Test whether the age/cognition effects exist after controlling average controllability.```
 4. 5th_Energy_Effects_RegressModCon.R
-Test whether the age/cognition effects exist after controlling modal controllability.
+<br>&emsp; ```Test whether the age/cognition effects exist after controlling modal controllability.```
 5. 7th_Energy_Effects_RegressModularity.R
-Test whether the age/cognition effects exist after controlling modularity Q index.
+<br>&emsp; ```Test whether the age/cognition effects exist after controlling modularity Q index.```
 
 ### 7th_Vary_Rho_T_AgeCognitionEffects.R
 Varying rho and T parameters to see whether the age and cognition effects still exist. The range of both rho and T were both [0.1 0.2 0.5 0.8 1 2 5 8 10].
