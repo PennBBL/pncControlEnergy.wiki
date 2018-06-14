@@ -21,11 +21,13 @@ Matlab codes to calculate the control energy. Mean working memory activation was
    <br>&emsp; ```Finally, a 949*233 energy matrix was created, representing the energy each region needed to transition from initial state to target state for all subjects.```
 2. EnergyCal_FA_All0Ini_ActivaMeanTarget_NullNetworks.m
    <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution but destroys the network topology structure. Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/).```
-3. EnergyCal_FA_All0Ini_ActivaMeanTargetRandom.m
+3. EnergyCal_FA_All0Ini_ActivaMeanTarget_NullNetworks_PreservingDegree.m
+   <br>&emsp; ```Compared to script 2, here we used null networks that only preserves the degree distribution. Repeated 100 times. Null networks were created using function randmio_und.m of BCT (https://sites.google.com/site/bctnet/).```
+4. EnergyCal_FA_All0Ini_ActivaMeanTargetRandom.m
    <br>&emsp; ```Compared to script 1, here we shuffled the mean activation across nodes. Repeated 100 times.```
-4. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
+5. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
    <br>&emsp; ```Try different rho parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter rho.```
-5. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
+6. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
    <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter T.```
 
 ### 4th_Extract_WholeBrainStrength.m
