@@ -21,17 +21,21 @@ Matlab codes to calculate the control energy. Mean working memory activation was
    <br>&emsp; ```Finally, a 949*233 energy matrix was created, representing the energy each region needed to transition from initial state to target state for all subjects.```
 2. EnergyCal_FA_All0Ini_ActivaMeanTarget_NullNetworks.m
    <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution but destroys the network topology structure. Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/).```
-3. EnergyCal_FA_All0Ini_ActivaMeanTargetRandom.m
+3. EnergyCal_FA_All0Ini_ActivaMeanTargetShuffled.m
    <br>&emsp; ```Compared to script 1, here we shuffled the mean activation across nodes. Repeated 100 times.```
 4. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
    <br>&emsp; ```Try different rho parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter rho.```
 5. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
    <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter T.```
 
-### 4th_Extract_WholeBrainStrength.m
+### 4th_Energy_CompareToNullNetworks.R
+Comparing the control energy with real networks to those obtained from the corresponding null networks at both whole brain average level and nodal level. 
+<br>&emsp; ```We hypothesized that the topological structure of brain network selectively optimized the energy cost of working memory - related regions. ```
+
+### 5th_Extract_WholeBrainStrength.m
 Extracting the total connection strength (i.e., the sum of all connection values) of FA matrices, which was used as covariate in the statistical analysis. 
 
-### 5th_Energy_AgeCognition_Effects.R
+### 6th_Energy_AgeCognition_Effects.R
 Age and cognition effect of energy. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 1. Visualize the energy for each Yeo system 
 <br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
@@ -39,9 +43,12 @@ Age and cognition effect of energy. Generalized additive model, which assesses a
 <br>&emsp; ```As 8-23 ages is characterized rapid development of executive control, we expect the control energy needed for the transition changes with development. ```
 3. Cognition (i.e., n-back in-scanner working memory task performance) effect of Yeo system and nodal level across all subjects
 <br>&emsp; ```We expect subjects with better working memory performance need less energy to arrive the target state (i.e., mean working memory activation)```
-<br>&emsp; ```23 subjects did not have cognition scores, so only 926 subjects here.```
+<br>&emsp; ```23 subjects did not have cognition scores, so 926 subjects were used here.```
+4. Cognition (i.e., accuracy of executive function, social cognition and memory) effect at Yeo system level
+<br>&emsp; ```We expect there will be negative effect on accuracy of executive function, but not on social cognition or memory.```
+<br>&emsp; ```2 subjects did not have these cognition scores, so 947 subjects were used here.```
 
-### 6th_AgeCognitionEffects_Validation
+### 7th_AgeCognitionEffects_Validation
 #### Controlling confounding factors
 1. 1st_Energy_Effects_NullNetworks.R 
 <br>&emsp; ```Test whether the age and cognition effects exist in the null networks that preserves distribution of degree and strength but destroys the topological structure, to demonstrate the age and cognition effects were related to the topological structure of brain networks.```
@@ -54,20 +61,20 @@ Age and cognition effect of energy. Generalized additive model, which assesses a
 5. 7th_Energy_Effects_RegressModularity.R
 <br>&emsp; ```Test whether the age/cognition effects exist after controlling modularity Q index.```
 
-### 7th_Vary_Rho_T_AgeCognitionEffects.R
+### 8th_Vary_Rho_T_AgeCognitionEffects.R
 Varying rho and T parameters to see whether the age and cognition effects still exist. The range of both rho and T were both [0.1 0.2 0.5 0.8 1 2 5 8 10].
 
-### 8th_PredictAge
+### 9th_PredictAge
 1. 1st_EnergyAgeCognition_SaveMat.R:
 <br>&emsp; ```Extracting energy, demographics, cognition and total network strength for prediction analysis.```
 2. 2nd_AgePrediction_Energy_2Fold.py
-<br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, split half/2-fold cross validation. We first sorted the subjects according to the age and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...).```
+<br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, split half (i.e., or named 2-fold cross validation) was used here. We first sorted the subjects according to the age and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...).```
 3. 3th_Prediction_Sig_Specificity.m
 <br>&emsp; ```Calculating the correlation between actual and predicted scores controlling age, sex, handedness, head motion during diffusion scanning, total brain volume and total connection strength.```
 4. 4th_Weight_AllSubjects.py
 <br>&emsp; ```Using all subjects to calculate a prediction contribution map.```
 5. 5th_AgePrediction_Energy_2Fold_RandomCV.py
-<br>&emsp; ```Validate the prediction using random split half, which was repeated 20 times and then be averaged.```
+<br>&emsp; ```Validate the prediction using random split half, which was repeated 100 times and then be averaged.```
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
