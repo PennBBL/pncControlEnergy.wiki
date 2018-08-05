@@ -34,11 +34,11 @@ Matlab codes to calculate the control energy. Mean working memory activation was
 We also used other physiologically plausible activation target states, based on cognitive systems specified a priori (Yeo et al., 2011, J Neurophysioi), as validation.
 
 6. EnergyCal_All0Ini_FP1_OnlyConstrainFP.m
-   <br>&emsp; ```Frontoparietal system activation as target state: the values of regions in frontoparietal system were 1, while the values of regions in other systems were 0.```
+   <br>&emsp; ```Frontoparietal system activation as target state: the values of regions in frontoparietal system were 1, while the values of regions in other systems were 0. We only constrain frontoparietal system.```
 7. EnergyCal_All0Ini_DM1_OnlyConstrainDM.m
-   <br>&emsp; ```Default mode system activation as target state: the values of regions in default mode system were 1, while the values of regions in other systems were 0.```
+   <br>&emsp; ```Default mode system activation as target state: the values of regions in default mode system were 1, while the values of regions in other systems were 0. We only constrain default mode system.```
 8. EnergyCal_All0Ini_Motor1_OnlyConstrainMotor.m
-   <br>&emsp; ```Motor system activation as target state: the values of regions in motor system were 1, while the values of regions in other systems were 0.```
+   <br>&emsp; ```Motor system activation as target state: the values of regions in motor system were 1, while the values of regions in other systems were 0. We only constrain motor system.```
 
 ### 5th_Energy_CompareToNullNetworks.R
 Comparing the control energy with real networks to those obtained from the corresponding null networks at whole brain average level. 
@@ -48,24 +48,27 @@ Comparing the control energy with real networks to those obtained from the corre
 Extracting the total connection strength (i.e., the sum of all connection values) of probabilistic network, which was used as covariate in the statistical analysis. 
 
 ### 7th_Energy_AgeEffects.R
-Age effects of control energy at whole-brain, Yeo system and nodal level across all subjects. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
+Age effects of control energy to reach working memory target state at whole-brain, Yeo system and nodal level across all subjects. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 <br>&emsp; ```As 8-23 ages is characterized rapid development of executive control, we expect the control energy needed for the transition decreases with development. ```
 
-### 7th_AgeEffects_Validation
+### 8th_AgeEffects_Validation
 #### Controlling confounding factors
 1. 1st_Energy_Effects_NullNetworks.R 
-<br>&emsp; ```Test whether the age and cognition effects exist in the null networks that preserves distribution of degree and strength but destroys the topological structure, to demonstrate the age and cognition effects were related to the topological structure of brain networks.```
+<br>&emsp; ```Test whether the age effects exist in the null networks that preserves distribution of degree and strength, to demonstrate the age effects were related to the topological structure of brain networks.```
 2. 2nd_Energy_Effects_ShuffledTarget.R
-<br>&emsp; ```Test whether the age/cognition effects exist after shuffling the target state across the nodes, to demonstrate the age and cognition effects of energy were specific to working memory target state.```
-3. 4th_Energy_Effects_RegressAvgCon.R
-<br>&emsp; ```Test whether the age/cognition effects exist after controlling average controllability.```
-4. 5th_Energy_Effects_RegressModCon.R
-<br>&emsp; ```Test whether the age/cognition effects exist after controlling modal controllability.```
-5. 7th_Energy_Effects_RegressModularity.R
-<br>&emsp; ```Test whether the age/cognition effects exist after controlling modularity Q index.```
-
-### 8th_Vary_Rho_T_AgeCognitionEffects.R
-Varying rho and T parameters to see whether the age and cognition effects still exist. The range of both rho and T were both [0.1 0.2 0.5 0.8 1 2 5 8 10].
+<br>&emsp; ```Test whether the age effects exist after shuffling the target state across the nodes, to demonstrate the age effects of energy were specific to working memory target state.```
+3. 4th_Energy_Effects_RegressModCon.R
+<br>&emsp; ```Test whether the age effects exist after controlling modal controllability.```
+4. 6th_Energy_Effects_RegressModularity.R
+<br>&emsp; ```Test whether the age effects exist after controlling modularity Q index.```
+5. 7th_Vary_Rho_T_AgeEffects.R
+<br>&emsp; ```Varying rho and T parameters to see whether the age effects still exist. The range of both rho and T were both [0.1 0.2 0.5 0.8 1 2 5 8 10].```
+6. 8th_Energy_AgeEffects_FP1_OnlyConstrainFP.R
+<br>&emsp; ```Age effects of control energy to reach the frontoparietal system activation.```
+7. 9th_Energy_AgeEffects_DMN1_OnlyConstrainDM.R
+<br>&emsp; ```Age effects of control energy to reach the default mode system deactivation.```
+8. 10th_Energy_AgeEffects_Motor1_OnlyConstrainMotor.R
+<br>&emsp; ```Age effects of control energy to reach the motor system activation.```
 
 ### 9th_PredictAge
 1. 1st_EnergyAgeCognition_SaveMat.R:
