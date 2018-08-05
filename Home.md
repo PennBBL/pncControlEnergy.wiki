@@ -32,6 +32,7 @@ Matlab codes to calculate the control energy. Mean working memory activation was
    <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10. We used this data to explore whether the results will be impacted by parameter T.```
 
 We used other physiologically plausible activation target states, based on cognitive systems specified a priori (Yeo et al., 2011, J Neurophysioi).
+
 6. EnergyCal_All0Ini_FP1_OnlyConstrainFP.m
    <br>&emsp; ```Frontoparietal system activation as target state: the values of regions in frontoparietal system were 1, while the values of regions in other systems were 0.```
 7. EnergyCal_All0Ini_DM1_OnlyConstrainDM.m
