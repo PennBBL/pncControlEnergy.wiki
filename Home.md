@@ -17,19 +17,21 @@ We calculated all 946 subjects' average working memory activation (2back>0back c
 <br>&emsp; ```Based on the criteria nbackExclude == 0 and nbackZerobackNrExclude == 0, only 857 subjects' activation data was available. And 182 subjects have NAN values which was caused by failure to cover the whole brain during n-back scanning. Finally, the activation data of 675 subjects were averaged.```
 <br>&emsp; ```Then, we extracted the demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
 
-### 3rd_Energy_Calculation: 
+### 4rd_Energy_Calculation: 
 Matlab codes to calculate the control energy. Mean working memory activation was used as all subjects' target state. Connection probabilistic matrices based on FSL's probabilistic tractography were used, which allowed us to model up to two crossing fibers per voxel compared to tensor-based deterministic approaches (Behrens et al., Nature Neuroscience, 2003; Behrens et al., NeuroImage, 2007; Graham et al., NeuroImage, 2018; Gong et al., Cerebral Cortex, 2009). 
-1. EnergyCal_FA_All0Ini_ActivaMeanTarget.m 
+1. EnergyCal_All0Ini_ActivaMeanTarget.m 
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean working memory activation. ```
-   <br>&emsp; ```Finally, a 949*233 energy matrix was created, representing the energy each region needed to transition from initial state to target state for all subjects.```
-2. EnergyCal_FA_All0Ini_ActivaMeanTarget_NullNetworks.m
-   <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution but destroys the network topology structure. Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/).```
-3. EnergyCal_FA_All0Ini_ActivaMeanTargetShuffled.m
-   <br>&emsp; ```Compared to script 1, here we shuffled the mean activation across nodes. Repeated 100 times.```
-4. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
-   <br>&emsp; ```Try different rho parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter rho.```
-5. EnergyCal_FA_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
-   <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10; the parameters range followed Jeni's paper. We used this data to explore whether the results will be impacted by parameter T.```
+   <br>&emsp; ```Finally, a 949*232 energy matrix was created, representing the energy each region needed to transition from initial state to target state for all subjects.```
+2. EnergyCal_All0Ini_ActivaMeanTarget_NullNetworks.m
+   <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution. We Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/).```
+3. EnergyCal_All0Ini_ActivaMeanTargetShuffled.m
+   <br>&emsp; ```Compared to script 1, here we shuffled the mean activation across nodes randomly. We repeated 100 times.```
+4. EnergyCal_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
+   <br>&emsp; ```Try different rho parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10. We used this data to explore whether the results will be impacted by parameter rho.```
+5. EnergyCal_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
+   <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10. We used this data to explore whether the results will be impacted by parameter T.```
+
+We used other physiologically plausible activation target states, based on cognitive systems specified a priori (Yeo et al., 2011, J Neurophysioi).
 
 ### 4th_Energy_CompareToNullNetworks.R
 Comparing the control energy with real networks to those obtained from the corresponding null networks at both whole brain average level and nodal level. 
