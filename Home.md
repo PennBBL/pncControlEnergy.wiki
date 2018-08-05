@@ -40,27 +40,18 @@ We also used other physiologically plausible activation target states, based on 
 8. EnergyCal_All0Ini_Motor1_OnlyConstrainMotor.m
    <br>&emsp; ```Motor system activation as target state: the values of regions in motor system were 1, while the values of regions in other systems were 0.```
 
-### 4th_Energy_CompareToNullNetworks.R
-Comparing the control energy with real networks to those obtained from the corresponding null networks at both whole brain average level and nodal level. 
-<br>&emsp; ```We hypothesized that the topological structure of brain network selectively optimized the energy cost of working memory - related regions. ```
+### 5th_Energy_CompareToNullNetworks.R
+Comparing the control energy with real networks to those obtained from the corresponding null networks at whole brain average level. 
+<br>&emsp; ```We hypothesized that the real brain network need less energy compared to the null network, because of the optimised topological structure.```
 
-### 5th_Extract_WholeBrainStrength.m
-Extracting the total connection strength (i.e., the sum of all connection values) of FA matrices, which was used as covariate in the statistical analysis. 
+### 6th_Extract_WholeBrainStrength.m
+Extracting the total connection strength (i.e., the sum of all connection values) of probabilistic network, which was used as covariate in the statistical analysis. 
 
-### 6th_Energy_AgeCognition_Effects.R
-Age and cognition effect of energy. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
-1. Visualize the energy for each Yeo system 
-<br>&emsp; ```We expect the frontal parietal system, which is responsible for executive control, will present high control energy```
-2. Age effect of the energy at both Yeo system and nodal level across all subjects
-<br>&emsp; ```As 8-23 ages is characterized rapid development of executive control, we expect the control energy needed for the transition changes with development. ```
-3. Cognition (i.e., n-back in-scanner working memory task performance) effect of Yeo system and nodal level across all subjects
-<br>&emsp; ```We expect subjects with better working memory performance need less energy to arrive the target state (i.e., mean working memory activation)```
-<br>&emsp; ```23 subjects did not have cognition scores, so 926 subjects were used here.```
-4. Cognition (i.e., accuracy of executive function, social cognition and memory) effect at Yeo system level
-<br>&emsp; ```We expect there will be negative effect on accuracy of executive function, but not on social cognition or memory.```
-<br>&emsp; ```2 subjects did not have these cognition scores, so 947 subjects were used here.```
+### 7th_Energy_AgeEffects.R
+Age effects of control energy at whole-brain, Yeo system and nodal level across all subjects. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
+<br>&emsp; ```As 8-23 ages is characterized rapid development of executive control, we expect the control energy needed for the transition decreases with development. ```
 
-### 7th_AgeCognitionEffects_Validation
+### 7th_AgeEffects_Validation
 #### Controlling confounding factors
 1. 1st_Energy_Effects_NullNetworks.R 
 <br>&emsp; ```Test whether the age and cognition effects exist in the null networks that preserves distribution of degree and strength but destroys the topological structure, to demonstrate the age and cognition effects were related to the topological structure of brain networks.```
