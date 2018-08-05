@@ -13,10 +13,9 @@ Selecting our sample (i.e., 949 subjects), and extracting brain activation data 
 Copying probabilistic matrices and removing the 192th region (i.e., lateraloccipital_2_L) from the matrix for all 946 subjects, resulting in a 232*232 matrix for each subject. We removed this region because it was missing in 18 subjects' brain parcellation map. 
 
 ### 3th_ActivationBehaviorExtract.m 
-<br>&emsp; ```Further, we calculated all 946 subjects' average working memory activation (2back>0back contrast), which was used as all subjects' target state in the following control analysis. Based on the criteria nbackExclude == 0 and nbackZerobackNrExclude == 0, only 857 subjects' activation data was available. And 182 subjects have NAN values which was caused by failure to cover the whole brain during scanning. Finally, the activation data of 675 subjects were averaged.```
-<br>&emsp; ```Finally, extracting demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
-
-
+We calculated all 946 subjects' average working memory activation (2back>0back contrast), which was used as all subjects' target state in the following control analysis. 
+<br>&emsp; ```Based on the criteria nbackExclude == 0 and nbackZerobackNrExclude == 0, only 857 subjects' activation data was available. And 182 subjects have NAN values which was caused by failure to cover the whole brain during n-back scanning. Finally, the activation data of 675 subjects were averaged.```
+<br>&emsp; ```Then, we extracted the demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
 
 ### 3rd_Energy_Calculation: 
 Matlab codes to calculate the control energy. Mean working memory activation was used as all subjects' target state. FA matrices were used, which is consistent with our previous works (Graham et al., Current Biology, 2017; Gu et al., NeuroImage, 2017; Jeni et al., 2018). 
