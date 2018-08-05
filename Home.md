@@ -71,16 +71,18 @@ Age effects of control energy to reach working memory target state at whole-brai
 <br>&emsp; ```Age effects of control energy to reach the motor system activation.```
 
 ### 9th_PredictAge
+Individualized prediction of brain maturity using the pattern of whole-brain control energy.
 1. 1st_EnergyAgeCognition_SaveMat.R:
-<br>&emsp; ```Extracting energy, demographics, cognition and total network strength for prediction analysis.```
+<br>&emsp; ```Extracting energy, demographics, and total network strength for prediction analysis.```
 2. 2nd_AgePrediction_Energy_2Fold.py
-<br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, split half (i.e., or named 2-fold cross validation) was used here. We first sorted the subjects according to the age and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...).```
-3. 3th_Prediction_Sig_Specificity.m
-<br>&emsp; ```Calculating the correlation between actual and predicted scores controlling age, sex, handedness, head motion during diffusion scanning, total brain volume and total connection strength.```
+<br>&emsp; ```Predict brain maturity using whole-brain control energy pattern, 2-fold cross-validation/split-half was used here. We first sorted the subjects according to the age and split the subjects into two halves, the first one is (1st, 3rd, 5th, ...) and the second one is (2nd, 4th, 6th, ...).```
+<br>&emsp; ```We applied permutation testing (i.e., 1,000 times) to evaluate the significance of the prediction accuracy.```
+3. 3th_Prediction_Sig.m
+<br>&emsp; ```Calculating the significance of the prediction accuracy based on the results of permutation testing.```
 4. 4th_Weight_AllSubjects.py
-<br>&emsp; ```Using all subjects to calculate a prediction contribution map.```
+<br>&emsp; ```Using all subjects to calculate a contribution map of prediction.```
 5. 5th_AgePrediction_Energy_2Fold_RandomCV.py
-<br>&emsp; ```Validate the prediction using random split half, which was repeated 100 times and then be averaged.```
+<br>&emsp; ```Validate the prediction using random split half, which was repeated 100 times and then averaged.```
 
 ## Note:
 g_ls.m is a funtion that will be used in the Maltab scripts here. PSOM (http://psom.simexp-lab.org/) is used for parallelization when calculating all subjects' energy metrics. I recommend to set path /data/jux/BBL/projects/pncControlEnergy/scripts/MatlabToolbox/PANDA_1.3.1_64. g_ls.m and PSOM are included in this folder.
