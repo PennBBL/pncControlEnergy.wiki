@@ -5,14 +5,18 @@ Working memory capacity develops rapidly during adolescence, and failures of wor
 
 ## Run the codes according to the order:
 
-### 1st_SubjectFilter_BehaviorActivationExtract.R: 
+### 1st_SubjectFilter.R: 
 Selecting our sample (i.e., 949 subjects), and extracting brain activation data and behavior data. 
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Or the remaining 949 subjects, 3 subjects were excluded because one brain region was missing during the brain parcellation. Finally, a sample of 946 subjects was created.```
+
+### 2nd_Matrix_Extraction_Remove_BrainStem.m 
+Copying probabilistic matrices and removing the 192th region (i.e., lateraloccipital_2_L) from the matrix for all 946 subjects, resulting in a 232*232 matrix for each subject. We removed this region because it was missing in 18 subjects' brain parcellation map. 
+
+### 3th_ActivationBehaviorExtract.m 
 <br>&emsp; ```Further, we calculated all 946 subjects' average working memory activation (2back>0back contrast), which was used as all subjects' target state in the following control analysis. Based on the criteria nbackExclude == 0 and nbackZerobackNrExclude == 0, only 857 subjects' activation data was available. And 182 subjects have NAN values which was caused by failure to cover the whole brain during scanning. Finally, the activation data of 675 subjects were averaged.```
 <br>&emsp; ```Finally, extracting demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
 
-### 2nd_Matrix_Extraction_Remove_BrainStem.m 
-Copying FA matrices and removing the brain stem from the matrix for all 949 subjects, resulting in a 233*233 matrix for each subject.
+
 
 ### 3rd_Energy_Calculation: 
 Matlab codes to calculate the control energy. Mean working memory activation was used as all subjects' target state. FA matrices were used, which is consistent with our previous works (Graham et al., Current Biology, 2017; Gu et al., NeuroImage, 2017; Jeni et al., 2018). 
