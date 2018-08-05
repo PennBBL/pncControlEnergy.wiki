@@ -23,7 +23,7 @@ Matlab codes to calculate the control energy. Mean working memory activation was
    <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean working memory activation. ```
    <br>&emsp; ```Finally, a 949*232 energy matrix was created, representing the energy each region needed to transition from initial state to target state for all subjects.```
 2. EnergyCal_All0Ini_ActivaMeanTarget_NullNetworks.m
-   <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution. We Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/).```
+   <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution. We Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/). The script for generating null networks is in folder 'NullNetworks'.  ```
 3. EnergyCal_All0Ini_ActivaMeanTargetShuffled.m
    <br>&emsp; ```Compared to script 1, here we shuffled the mean activation across nodes randomly. We repeated 100 times.```
 4. EnergyCal_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
@@ -32,6 +32,12 @@ Matlab codes to calculate the control energy. Mean working memory activation was
    <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10. We used this data to explore whether the results will be impacted by parameter T.```
 
 We used other physiologically plausible activation target states, based on cognitive systems specified a priori (Yeo et al., 2011, J Neurophysioi).
+6. EnergyCal_All0Ini_FP1_OnlyConstrainFP.m
+   <br>&emsp; ```Frontoparietal system activation as target state: the values of regions in frontoparietal system were 1, while the values of regions in other systems were 0.```
+7. EnergyCal_All0Ini_DM1_OnlyConstrainDM.m
+   <br>&emsp; ```Default mode system activation as target state: the values of regions in default mode system were 1, while the values of regions in other systems were 0.```
+8. EnergyCal_All0Ini_Motor1_OnlyConstrainMotor.m
+   <br>&emsp; ```Motor system activation as target state: the values of regions in motor system were 1, while the values of regions in other systems were 0.```
 
 ### 4th_Energy_CompareToNullNetworks.R
 Comparing the control energy with real networks to those obtained from the corresponding null networks at both whole brain average level and nodal level. 
