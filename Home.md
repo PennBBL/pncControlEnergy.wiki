@@ -1,44 +1,31 @@
 Welcome to the pncControlEnergy wiki!
 
 ## Abstract: 
-Working memory capacity develops rapidly during adolescence, and failures of working memory are associated with both risk-taking behaviors and psychopathology. However, it remains relatively unknown how brain structural networks mature during this critical period to facilitate energetically demanding transitions to activation states necessary for working memory performance. In a sample of 946 human youths (ages 8-23) who completed both diffusion imaging and a working memory fMRI task as part of the Philadelphia Neurodevelopment Cohort, we capitalized upon recent advances in network control theory in order to calculate the control energy necessary to achieve a working memory activation state given the existing structural network topology.  We found that with development, the control energy required to transition to the working memory target state declined, especially in frontoparietal and default mode systems. Moreover, the whole-brain control energy pattern contains sufficient information to make accurate predictions about individuals’ brain maturity across development. Our results could not be explained by changes in general network control properties or network modularity. Taken together, these results reveal a mechanism by which structural networks develop during adolescence to facilitate the instantiation of activation states necessary for executive function. 
+Executive function develops rapidly during adolescence, and failures of executive function are associated with both risk-taking behaviors and psychopathology. However, it remains relatively unknown how brain structural networks mature during this critical period to facilitate energetically demanding transitions to activate the frontoparietal system, which is critical for executive function. In a sample of 946 human youths (ages 8-23) who completed diffusion imaging as part of the Philadelphia Neurodevelopment Cohort, we capitalized upon recent advances in network control theory in order to calculate the control energy necessary to activate the frontoparietal system given the existing structural network topology. We found that with development, the control energy required to activate frontoparietal system declined. Moreover, we found that this control energy pattern contains sufficient information to make accurate predictions about individuals’ brain maturity across development. Finally, the control energy costs of the cingulate cortex were negatively correlated with performance of executive function. Our results could not be explained by changes in general network control properties or network modularity. Taken together, these results reveal a mechanism by which structural networks develop during adolescence to facilitate the instantiation of activation states necessary for executive function. 
 
 ## Run the codes according to the order:
 
 ### 1st_SubjectFilter.R: 
-Selecting our sample (i.e., 949 subjects), and extracting brain activation data and behavior data. 
+Selecting our sample (i.e., 946 subjects). 
 <br>&emsp; ```Inclusion criteria: fsFinalExclude = 0; dti64ProtocolValidationStatus = 1; b0ProtocolValidationStatus = 1; dti64Exclude = 0; healthExcludev2 = 0; ltnExcludev2 = 0. Or the remaining 949 subjects, 3 subjects were excluded because one brain region was missing during the brain parcellation. Finally, a sample of 946 subjects was created.```
 
 ### 2nd_Matrix_Extraction_Remove_BrainStem.m 
 Copying probabilistic matrices and removing the 192th region (i.e., lateraloccipital_2_L) from the matrix for all 946 subjects, resulting in a 232*232 matrix for each subject. We removed this region because it was missing in 18 subjects' brain parcellation map. 
 
-### 3th_ActivationBehaviorExtract.m 
-We calculated all 946 subjects' average working memory activation (2back>0back contrast), which was used as all subjects' target state in the following control analysis. 
-<br>&emsp; ```Based on the criteria nbackExclude == 0 and nbackZerobackNrExclude == 0, only 857 subjects' activation data was available. And 182 subjects have NAN values which was caused by failure to cover the whole brain during n-back scanning. Finally, the activation data of 675 subjects were averaged.```
-<br>&emsp; ```Then, we extracted the demographics, total brain volume, head motion during diffusion scanning and in-scanner n-back task performance.``` 
+### 3th_BehaviorExtract.m 
+<br>&emsp; ```We extracted the demographics, total brain volume, head motion during diffusion scanning and executive function performance.``` 
 
 ### 4rd_Energy_Calculation: 
-Matlab codes to calculate the control energy. Mean working memory activation was used as all subjects' target state. Connection probabilistic matrices based on FSL's probabilistic tractography were used, which allowed us to model up to two crossing fibers per voxel compared to tensor-based deterministic approaches (Behrens et al., Nature Neuroscience, 2003; Behrens et al., NeuroImage, 2007; Graham et al., NeuroImage, 2018; Gong et al., Cerebral Cortex, 2009). 
-1. EnergyCal_All0Ini_ActivaMeanTarget.m 
-   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: mean working memory activation. ```
+Matlab codes to calculate the control energy. Frontoparietal system activation, which was specified a priori (Yeo et al., 2011, J Neurophysioi), was used as all subjects' target state. Connection probabilistic matrices based on FSL's probabilistic tractography were used, which allowed us to model up to two crossing fibers per voxel compared to tensor-based deterministic approaches (Behrens et al., Nature Neuroscience, 2003; Behrens et al., NeuroImage, 2007; Graham et al., NeuroImage, 2018; Gong et al., Cerebral Cortex, 2009). 
+1. EnergyCal_All0Ini_TargetFP.m 
+   <br>&emsp; ```Initial state: all 0 in whole brain; Target state: frontoparietal activation. ```
    <br>&emsp; ```Finally, a 949*232 energy matrix was created, representing the energy each region needed to transition from initial state to target state for all subjects.```
-2. EnergyCal_All0Ini_ActivaMeanTarget_NullNetworks.m
+2. EnergyCal_All0Ini_TargetFP_NullNetworks.m
    <br>&emsp; ```Compared to script 1, here we used null networks that simultaneously preserves the degree and strength distribution. We Repeated 100 times. Null networks were created using function null_model_und_sign.m of BCT (https://sites.google.com/site/bctnet/). The script for generating null networks is in folder 'NullNetworks'.  ```
-3. EnergyCal_All0Ini_ActivaMeanTargetShuffled.m
+3. EnergyCal_All0Ini_TargetFPShuffled.m
    <br>&emsp; ```Compared to script 1, here we shuffled the mean activation across nodes randomly. We repeated 100 times.```
-4. EnergyCal_All0Ini_ActivaIndiviZScoreTarget_VaryRho.m: 
-   <br>&emsp; ```Try different rho parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10. We used this data to explore whether the results will be impacted by parameter rho.```
-5. EnergyCal_All0Ini_ActivaIndiviZScoreTarget_VaryT.m: 
-   <br>&emsp; ```Try different T parameters: 0.1, 0.2, 0.5, 0.8, 2, 5, 8, 10. We used this data to explore whether the results will be impacted by parameter T.```
-
-We also used other physiologically plausible activation target states, based on cognitive systems specified a priori (Yeo et al., 2011, J Neurophysioi), as validation.
-
-6. EnergyCal_All0Ini_FP1_OnlyConstrainFP.m
-   <br>&emsp; ```Frontoparietal system activation as target state: the values of regions in frontoparietal system were 1, while the values of regions in other systems were 0. We only constrain frontoparietal system.```
-7. EnergyCal_All0Ini_DM1_OnlyConstrainDM.m
-   <br>&emsp; ```Default mode system activation as target state: the values of regions in default mode system were 1, while the values of regions in other systems were 0. We only constrain default mode system.```
-8. EnergyCal_All0Ini_Motor1_OnlyConstrainMotor.m
-   <br>&emsp; ```Motor system activation as target state: the values of regions in motor system were 1, while the values of regions in other systems were 0. We only constrain motor system.```
+4. EnergyCal_All0Ini_TargetMotor.m: 
+   <br>&emsp; ```Motor system activation was used as target state here.```
 
 ### 5th_Energy_CompareToNullNetworks.R
 Comparing the control energy with real networks to those obtained from the corresponding null networks at whole brain average level. 
@@ -47,9 +34,11 @@ Comparing the control energy with real networks to those obtained from the corre
 ### 6th_Extract_WholeBrainStrength.m
 Extracting the total connection strength (i.e., the sum of all connection values) of probabilistic network, which was used as covariate in the statistical analysis. 
 
-### 7th_Energy_AgeEffects.R
-Age effects of control energy to reach working memory target state at whole-brain, Yeo system and nodal level across all subjects. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
+### 7th_Energy_AgeCognitionEffects.R
+1. Age effects of control energy to activate frontoparietal system at whole-brain, Yeo system and nodal level across all subjects. Generalized additive model, which assesses a penalty with increasing nonlinearity to avoid overfitting the data, was used for statistics, because age effect is non-linear.
 <br>&emsp; ```As 8-23 ages is characterized rapid development of executive control, we expect the control energy needed for the transition decreases with development. ```
+2. Cognition effects of control energy to activate frontoparietal system. We controlled the age here. 
+<br>&emsp; ```We expect subjects with better executive function performance need less control energy to activate frontoparietal system. ```
 
 ### 8th_AgeEffects_Validation
 #### Controlling confounding factors
@@ -61,13 +50,7 @@ Age effects of control energy to reach working memory target state at whole-brai
 <br>&emsp; ```Test whether the age effects exist after controlling modal controllability.```
 4. 6th_Energy_Effects_RegressModularity.R
 <br>&emsp; ```Test whether the age effects exist after controlling modularity Q index.```
-5. 7th_Vary_Rho_T_AgeEffects.R
-<br>&emsp; ```Varying rho and T parameters to see whether the age effects still exist. The range of both rho and T were both [0.1 0.2 0.5 0.8 1 2 5 8 10].```
-6. 8th_Energy_AgeEffects_FP1_OnlyConstrainFP.R
-<br>&emsp; ```Age effects of control energy to reach the frontoparietal system activation.```
-7. 9th_Energy_AgeEffects_DMN1_OnlyConstrainDM.R
-<br>&emsp; ```Age effects of control energy to reach the default mode system deactivation.```
-8. 10th_Energy_AgeEffects_Motor1_OnlyConstrainMotor.R
+5. 7th_Energy_AgeEffects_TargetMotor.R
 <br>&emsp; ```Age effects of control energy to reach the motor system activation.```
 
 ### 9th_PredictAge
