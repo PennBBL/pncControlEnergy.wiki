@@ -45,7 +45,7 @@ Extracting the total connection strength (i.e., the sum of all connection values
 1. 1st_Energy_Effects_NullNetworks.R 
 <br>&emsp; ```Test whether the age effects exist in the null networks that preserves distribution of degree and strength, to demonstrate the age effects were related to the topological structure of brain networks.```
 2. 2nd_Energy_Effects_ShuffledTarget.R
-<br>&emsp; ```Test whether the age effects exist after shuffling the target state across the nodes, to demonstrate the age effects of energy were specific to working memory target state.```
+<br>&emsp; ```Test whether the age effects exist after shuffling the target state across the nodes, to demonstrate the age effects of energy were specific to frontoparietal activation target state.```
 3. 4th_Energy_Effects_RegressModCon.R
 <br>&emsp; ```Test whether the age effects exist after controlling modal controllability.```
 4. 6th_Energy_Effects_RegressModularity.R
