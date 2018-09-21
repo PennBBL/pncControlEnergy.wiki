@@ -40,7 +40,10 @@ Extracting the total connection strength (i.e., the sum of all connection values
 2. Cognition effects of control energy to activate frontoparietal system. We controlled the age here. 
 <br>&emsp; ```We expect subjects with better executive function performance need less control energy to activate frontoparietal system. ```
 
-### 8th_AgeEffects_Validation
+### 8th_MediationAnalysis
+Having identified a significant relationship between control energy in the bilateral middle cingulate cortex and both age and executive function, we conducted mediation analyses to investigate the extent to which control energy accounted for the association between age and executive function. 
+
+### 9th_AgeEffects_Validation
 #### Controlling confounding factors
 1. 1st_Energy_Effects_NullNetworks.R 
 <br>&emsp; ```Test whether the age effects exist in the null networks that preserves distribution of degree and strength, to demonstrate the age effects were related to the topological structure of brain networks.```
@@ -53,7 +56,7 @@ Extracting the total connection strength (i.e., the sum of all connection values
 5. 7th_Energy_AgeEffects_TargetMotor.R
 <br>&emsp; ```Age effects of control energy to reach the motor system activation.```
 
-### 9th_PredictAge
+### 10th_PredictAge
 Individualized prediction of brain maturity using the pattern of whole-brain control energy.
 1. 1st_EnergyAgeCognition_SaveMat.R:
 <br>&emsp; ```Extracting energy, demographics, and total network strength for prediction analysis.```
